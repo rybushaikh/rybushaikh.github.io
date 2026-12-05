@@ -1,711 +1,366 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <title>Shaikh Rahheb</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
+<title>Rahheb Shaikh — Data Analyst</title>
+<meta name="description" content="Rahheb Shaikh is a Business Data Analyst in Boston, MA turning messy, multi-source data into dashboards, pipelines and models. SQL, Python, Power BI, Snowflake, dbt, ML and NLP.">
+<meta name="theme-color" content="#0b0d12">
 
-    <link rel="stylesheet" href="css/aos.css">
+<link rel="canonical" href="https://rybushaikh.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rahheb Shaikh">
+<meta property="og:title" content="Rahheb Shaikh — Data Analyst">
+<meta property="og:description" content="Rahheb Shaikh is a Business Data Analyst in Boston, MA turning messy, multi-source data into dashboards, pipelines and models. SQL, Python, Power BI, Snowflake, dbt, ML and NLP.">
+<meta property="og:url" content="https://rybushaikh.github.io/">
+<meta property="og:image" content="https://rybushaikh.github.io/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rahheb Shaikh — Data Analyst">
+<meta name="twitter:description" content="Rahheb Shaikh is a Business Data Analyst in Boston, MA turning messy, multi-source data into dashboards, pipelines and models. SQL, Python, Power BI, Snowflake, dbt, ML and NLP.">
+<meta name="twitter:image" content="https://rybushaikh.github.io/images/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23ffbd39'%3ER%3C/text%3E%3C/svg%3E">
+<script>
+(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
+if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}
+document.documentElement.setAttribute('data-theme',t);})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 9h11v11H9zM5 15V4h11"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol>
+</svg>
 
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Rahheb Shaikh</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#services-section" class="nav-link"><span>Services</span></a></li>
-	          <li class="nav-item"><a href="#skills-section" class="nav-link"><span>Skills</span></a></li>
-	          <li class="nav-item"><a href="#projects-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#volunteership-section" class="nav-link"><span>Volunteership</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	      <div class="slider-item ">
-	      	<div class="overlay"></div>
-	        <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/selfpic1.png);">
-	          		<div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Rahheb Shaikh</span></h1>
-			            <h2 class="mb-4">A data enthusiast</h2>
-			            <p><a href="#contact-section" class="btn btn-primary py-3 px-4">Contact me</a> <a href="#projects-section" class="btn btn-white btn-outline-white py-3 px-4">My projects</a></p>
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 9h11v11H9zM5 15V4h11"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol>
+</svg>
 
-	      <div class="slider-item">
-	      	<div class="overlay"></div>
-	        <div class="container">
-	          <div class="row d-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/SPBG8.png);">
-	          		<div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm a <span>Data Analyst</span> based in Boston, MA</h1>
-			            <p><a href="#contact-section" class="btn btn-primary py-3 px-4">Contact me</a> <a href="#resume-section" class="btn btn-white btn-outline-white py-3 px-4">My Experience</a></p>
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-	    </div>
-    </section>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
 
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-    		<div class="row d-flex">
-    			<div class="col-md-6 col-lg-5 d-flex">
-    				<div class="img-about img d-flex align-items-stretch">
-    					<div class="overlay"></div>
-	    				<div class="img d-flex align-self-stretch align-items-center" style="background-image:url(images/ABME.png);">
-	    				</div>
-    				</div>
-    			</div>
-    			<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-    				<div class="row justify-content-start pb-3">
-		          <div class="col-md-12 heading-section ftco-animate">
-		          	<h1 class="big">About</h1>
-		            <h2 class="mb-4">About Me</h2>
-		            <p>Data Analyst with 3+ years of experience leading business intelligence solution design, developing dashboards and data visualizations, and delivering actionable insights to business leaders across cross-functional organizations. Currently building two products, Differoo and Honar, while open to full-time data roles.</p>
-		            <ul class="about-info mt-4 px-md-0 px-2">
-		            	<li class="d-flex"><span>Name:</span> <span>Rahheb Shaikh</span></li>
-		            	<li class="d-flex"><span>Date of birth:</span> <span>April 17, 1998</span></li>
-		            	<li class="d-flex"><span>Address:</span> <span>Boston, MA, USA (open to relocate)</span></li>
-		            	<li class="d-flex"><span>Email:</span> <span>shaikhrahheb@gmail.com</span></li>
-		            	<li class="d-flex"><span>Phone: </span> <span>+18572306232</span></li>
-		            </ul>
-		          </div>
-		        </div>
-	          <div class="counter-wrap ftco-animate d-flex mt-md-3">
-              <div class="text">
-              	<p class="mb-4">
-	                <span class="number" data-number="3">0</span>
-	                <span>years of IT experience</span>
-                </p>
-                <p><a href="images/Rahheb_Shaikh_Resume_2026.pdf" class="btn btn-primary py-3 px-3" download="Rahheb_Shaikh_Resume.pdf">Download CV</a></p>
-              </div>
-	          </div>
-	        </div>
-        </div>
-    	</div>
-    </section>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Rahheb Shaikh, back to top">Rahheb Shaikh</a>
+    <nav class="links" id="links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#building">Building</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-act">
+      <button class="icon-btn" id="theme" type="button" aria-label="Toggle light and dark theme">
+        <svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <a class="btn btn-sm btn-primary resume-btn" href="images/Rahheb_Shaikh_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path class="m-open" d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-            <p>Here you can find my experience and also my volunteerships.</p>
-          </div>
-        </div>
-    		<div class="row">
-    			<div class="col-12">
-    				
-					
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow">// boston, ma — open to full-time data roles</p>
+    <h1>Rahheb Shaikh</h1>
+    <p class="role" aria-label="Data Analyst, BI Developer, Data Scientist"><span id="role" aria-hidden="true">Data Analyst</span><span class="caret" aria-hidden="true"></span></p>
+    <p class="lead">I turn messy, multi-source data into dashboards, pipelines and models that leaders actually use.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#projects">View my work</a>
+      <a class="btn btn-ghost" href="images/Rahheb_Shaikh_Resume.pdf" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-dl"/></svg>Download resume</a>
+      <span class="social">
+        <a class="icon-btn" href="https://www.linkedin.com/in/rahheb-shaikh" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-in"/></svg></a>
+        <a class="icon-btn" href="https://github.com/rybushaikh" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg></a>
+        <a class="icon-btn" href="mailto:shaikhrahheb@gmail.com" aria-label="Email Rahheb"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></a>
+      </span>
+    </div>
+    <dl class="stats">
+      <div><dt>years experience</dt><dd><span class="count" data-to="3">3</span>+</dd></div>
+      <div><dt>companies</dt><dd><span class="count" data-to="5">5</span></dd></div>
+      <div><dt>users served by dashboards</dt><dd><span class="count" data-to="10000" data-comma>10,000</span>+</dd></div>
+      <div><dt>startups building</dt><dd><span class="count" data-to="2">2</span></dd></div>
+    </dl>
+  </div>
+</section>
 
-    				 
-    				
-					 <!-- <div class="resume-wrap ftco-animate">
-				
-    					<span class="date">2014-2015</span>
-    					<h2>Diploma in Computer</h2>
-    					<span class="position">Cambridge University</span>
-    					<p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
-    				</div> -->	
-					<div class="resume-wrap ftco-animate">
-    					<span class="date">May 2025 - Present</span>
-    					<h2>Phoenix Solutions Inc. - Boston, MA, USA (Remote)</h2>
-    					<span class="position">Business Data Analyst Consultant</span>
-    					<p class="mt-4">Relevant Experience: 
-							<br>• Led discovery sessions with business leaders to scope technical requirements for novel BI solutions, translating business objectives into analytics roadmaps that improved project delivery timelines by 25% and boosted client satisfaction scores by 20%.
-							<br>• Designed and deployed self-service Power BI dashboards integrating KPIs across finance, operations, and HR, standardizing reporting frameworks and eliminating ad-hoc data requests by 50%.
-							<br>• Developed automated Python and SQL workflows to support BI reporting cycles, cutting manual reporting time by 45% and delivering consistent, actionable weekly insights to cross-functional stakeholders.
-							<br>• Implemented data validation and governance practices using dbt and Excel, ensuring 99% accuracy in financial reporting and compliance deliverables across business units.</p>
-    				</div>
-
-					<div class="resume-wrap ftco-animate">
-    					<span class="date">Ongoing</span>
-    					<h2>Honar (Personal Venture, Remote)</h2>
-    					<span class="position">Backend Developer (Founder)</span>
-    					<p class="mt-4">Relevant Experience: 
-							<br>• Designing and building backend architecture for Honar, a LinkedIn-style platform connecting laborers with employers across the US, India, and Saudi Arabia, including API design, database schema, and authentication systems.
-							<br>• Operating as solo founder, handling end-to-end product, infrastructure, and go-to-market planning alongside a second concurrent venture (Differoo).</p>
-    				</div>
-
-					<div class="resume-wrap ftco-animate">
-    					<span class="date">October 2024 - May 2025</span>
-    					<h2>Rebecca Everlene Trust Company - Chicago, IL, USA (Remote)</h2>
-    					<span class="position">Data Analyst</span>
-    					<p class="mt-4">Relevant Experience: 
-							<br>• Extracted and analyzed data from 4,000+ organizations using Python and SQL against relational database structures, achieving 98% data accuracy and strengthening data integrity across analytical workflows.
-							<br>• Designed and maintained Power BI dashboards and Excel-based BI tools tracking performance metrics for 10,000+ users, delivering actionable insights to organizational stakeholders across multiple business domains.
-							<br>• Developed automated pipelines integrating multi-source datasets to support consistent, standardized BI reporting, improving data reliability by 95% and reducing reporting turnaround time by 50%.</p>
-    				</div>
-					
-					<div class="resume-wrap ftco-animate">
-    					<span class="date">October 2023 - May 2024</span>
-    					<h2>Taxgpt.ca (Internship) - Ottawa, ON, Canada (Remote)</h2>
-    					<span class="position">Data Analyst and Scientist</span>
-    					<p class="mt-4">Relevant Experience:
-							<br>• Built an AI-powered retrieval pipeline using LangChain and OpenAI API, improving query search relevance by 40% and enabling real-time users to access complex data insights independently.
-							<br>• Applied NLP techniques (LDA, NMF) to segment 11,500+ queries into 7 topic categories, boosting retrieval efficiency by 35% and improving end-user experience.
-							<br>• Built end-to-end Python data pipelines for preprocessing and statistical modeling using pandas, NumPy, and NLTK, reducing manual data cleaning time by 45%.</p>
-    				</div>
-
-					<div class="resume-wrap ftco-animate">
-    					<span class="date">Graduated May 2024</span>
-    					<h2>Master of Science in Data Analytics and Data Science</h2>
-    					<span class="position">Northeastern University - Boston, MA &middot; GPA: 3.8/4.0</span>
-    				</div>
-
-				        <div class="resume-wrap ftco-animate">
-    					<span class="date">March 2021 - August 2022</span>
-    					<h2>Textile Manufacturing Co. - Mumbai, MH, India</h2>
-    					<span class="position">Data and Business Analyst</span>
-    					<p class="mt-4">Relevant Experience: 
-							<br>• Analyzed large-scale sales and inventory datasets on cloud-based data engineering infrastructure (AWS RDS, S3, BigQuery), improving operational decision-making efficiency by 40%.
-							<br>• Implemented Snowflake as a scalable cloud data warehouse and developed unified Power BI dashboards, reducing inventory waste by 30% and cutting order processing times by 25%.
-							<br>• Leveraged Salesforce CRM and customer segmentation analysis to support client acquisition and retention initiatives, expanding the client base from 17 to 23 and increasing profit margins by 2% per unit.</p>
-    				</div>
-    
-					<div class="resume-wrap ftco-animate">
-    					<span class="date">Graduated March 2021</span>
-    					<h2>Bachelor of Engineering in Information Technology</h2>
-    					<span class="position">University of Mumbai - Mumbai, MH &middot; GPA: 8.2/10</span>
-    				</div>
-				</div>
-    			<!-- <div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2014-2015</span>
-    					<h2>Art &amp; Creative Director</h2>
-    					<span class="position">Cambridge University</span>
-    					<p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
-    				</div>
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2014-2015</span>
-    					<h2>Wordpress Developer</h2>
-    					<span class="position">Cambridge University</span>
-    					<p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
-    				</div>
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2017-2018</span>
-    					<h2>UI/UX Designer</h2>
-    					<span class="position">Cambridge University</span>
-    					<p class="mt-4">A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
-    				</div> -->
-
-    			</div>
-    		</div>
-    		<div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="images/Rahheb_Shaikh_Resume_2026.pdf" class="btn btn-primary py-4 px-5" download="Rahheb_Shaikh_Resume.pdf">Download CV</a></p>
-    			</div>
-    		</div>
-    	</div>
-    </section>
-
-    <section class="ftco-section" id="services-section">
-    	<div class="container">
-    		<div class="row justify-content-center py-5 mt-5">
-          <div class="col-md-12 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Services</h1>
-            <h2 class="mb-4">Services</h2>
-            <p>These are all the services I provide</p>
-          </div>
-        </div>
-    		<div class="row">
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#projects-section" class="services-1">
-							<span class="icon">
-								<i class="flaticon-analysis"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">Data Analysis</h3>
-							</div>
-						</a>
-					</div>
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#projects-section" class="services-1">
-							<span class="icon">
-								<i class="flaticon-flasks"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">Data Science</h3>
-							</div>
-						</a>
-					</div>
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#projects-section" class="services-1">
-							<span class="icon">
-								<i class="flaticon-ideas"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">Business Intelligence</h3>
-							</div>
-						</a>
-					</div>
-
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#projects-section" class="services-1">
-							<span class="icon">
-								<i class="flaticon-analysis"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">Machine Learning</h3>
-							</div>
-						</a>
-					</div>
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#projects-section" class="services-1">
-							<span class="icon">
-								<i class="flaticon-flasks"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">Data Visualization</h3>
-							</div>
-						</a>
-					</div>
-					<div class="col-md-4 text-center d-flex ftco-animate">
-						<a href="#projects-section" class="services-1">
-							<span class="icon">
-								<i class="flaticon-ideas"></i>
-							</span>
-							<div class="desc">
-								<h3 class="mb-5">Data Research</h3>
-							</div>
-						</a>
-					</div>
-				</div>
-    	</div>
-    </section>
-
-		
-		<section class="ftco-section" id="skills-section">
-			<div class="container">
-				<div class="row justify-content-center pb-5">
-          <div class="col-md-12 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Skills</h1>
-            <h2 class="mb-4">My Skills</h2>
-            <p>These are all the skills I possess</p>
-          </div>
-        </div>
-				<div class="row">
-					<div class="col-md-6">
-						<div class="skill-cat ftco-animate mb-4">
-							<h3 class="mb-2">Data Analysis &amp; Querying</h3>
-							<p>SQL (MySQL, PostgreSQL), Python (pandas, NumPy), R, Excel (Power Query, Pivot Tables), A/B Testing, Statistics, Regression Analysis</p>
-						</div>
-						<div class="skill-cat ftco-animate mb-4">
-							<h3 class="mb-2">Business Intelligence &amp; Visualization</h3>
-							<p>Power BI, Tableau, Looker, matplotlib, Seaborn, Alteryx, DOMO, Dashboard Development, BI Solution Design</p>
-						</div>
-						<div class="skill-cat ftco-animate mb-4">
-							<h3 class="mb-2">Cloud &amp; Data Engineering</h3>
-							<p>AWS (RDS, S3), Google BigQuery, Snowflake, Azure, dbt, Apache Airflow, Spark, Databricks, Data Warehouse Modeling</p>
-						</div>
-					</div>
-					<div class="col-md-6">
-						<div class="skill-cat ftco-animate mb-4">
-							<h3 class="mb-2">Analytics &amp; Stakeholder Delivery</h3>
-							<p>Discovery Sessions, Requirements Scoping, Cross-functional Collaboration, Actionable Insights, Executive Presentations, Process Documentation</p>
-						</div>
-						<div class="skill-cat ftco-animate mb-4">
-							<h3 class="mb-2">Machine Learning &amp; AI</h3>
-							<p>scikit-learn, XGBoost, NLP (NLTK), LangChain, OpenAI API, Hugging Face Transformers, RAG Pipelines, Anomaly Detection</p>
-						</div>
-						<div class="skill-cat ftco-animate mb-4">
-							<h3 class="mb-2">Collaboration &amp; Tools</h3>
-							<p>Git/GitHub, Agile/Scrum, Jira, Cross-functional Stakeholder Communication, Data Governance, End-user Documentation</p>
-						</div>
-					</div>
-				</div>
-			</div>
-		</section>
- 
-
-    <section class="ftco-section ftco-project" id="projects-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-12 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">My Projects</h2>
-            <p>Here you can find all the academic and personal projects</p>
-          </div>
-        </div>
-    		<div class="row">
-    			<div class="col-md-6">
-    				<div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/PBI.png);">
-    					<div class="overlay"></div>
-	    				<div class="text text-center p-4">
-	    					<h3><a href="https://github.com/rybushaikh/Customer_segmentation">Retail Customer Segmentation &amp; Sales Analytics</a></h3>
-	    					<span>RFM Segmentation, Clustering (Python)</span>
-	    				</div>
-    				</div>
-  				</div>
-    			<div class="col-md-6">
-    				<div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/NEUDashboard.png);">
-    					<div class="overlay"></div>
-	    				<div class="text text-center p-4">
-	    					<h3><a href="https://github.com/rybushaikh/NU-Sustainability-and-Climate-Justice-Dashboard">NU Sustainability &amp; Climate Justice Dashboard</a></h3>
-	    					<span>Web Crawling (Python) and Visualization (Tableau)</span>
-	    				</div>
-    				</div>
-  				</div>
-    		</div>
-    		<div class="row mt-4">
-    			<div class="col-md-6">
-    				<div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/Fitbit.png);">
-    					<div class="overlay"></div>
-	    				<div class="text text-center p-4">
-	    					<h3><a href="https://github.com/rybushaikh/Healthcare-Claims-Analytics">Medicare Claims Analytics Platform</a></h3>
-	    					<span>AWS S3, Glue (PySpark ETL), Athena, Power BI</span>
-	    				</div>
-    				</div>
-  				</div>
-    			<div class="col-md-6">
-    				<div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/MHD.png);">
-    					<div class="overlay"></div>
-	    				<div class="text text-center p-4">
-	    					<h3><a href="https://github.com/rybushaikh/Mental-Health-project">Mental Health Predictive Analytics</a></h3>
-	    					<span>Logistic Regression, Random Forest (83% accuracy)</span>
-	    				</div>
-    				</div>
-  				</div>
-    		</div>
-    		<div class="row mt-4 justify-content-center">
-    			<div class="col-md-6">
-    				<div class="project img ftco-animate d-flex justify-content-center align-items-center" style="background-image: url(images/SPBG4.png);">
-    					<div class="overlay"></div>
-	    				<div class="text text-center p-4">
-	    					<h3><a href="https://github.com/rybushaikh/aml-risk-modeling">AML Transaction Risk Modeling System</a></h3>
-	    					<span>Isolation Forest, XGBoost (ROC-AUC 0.99), OFAC Screening</span>
-	    				</div>
-    				</div>
-  				</div>
-    		</div>
-    	</div>
-    </section>
-
-
-    <section class="ftco-section" id="volunteership-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Volunteership</h1>
-            <h2 class="mb-4">Volunteership and Certfications</h2>
-            <p>These are all the activities I do in my spare time</p>
-          </div>
-        </div>
-        <div class="row d-flex">
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://drive.google.com/file/d/1XgD8qCK7yJRl23xK5lkjsjB-v0zOeKLD/view" class="block-20" style="background-image: url('images/pub.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-              	<div class="d-flex align-items-center mb-3 meta">
-	                <p class="mb-0">
-	                	<span class="mr-2">May 21, 2021</span>
-	                	<a href="#" class="mr-2">Author</a>
-	                	<a href="#contact-section" class="meta-chat"><span class="icon-chat"></span> </a>
-	                </p>
-                </div>
-                <h3 class="heading"><a href="https://drive.google.com/drive/folders/13_pVAoGwxkPnpD5NIgwpOH95n9nQo64Q?usp=drive_link">Detection of Dermatological disorders through Image-Processing and Machine Learning.</a></h3>
-                <p>It is an extremely bulky process to predict a disease based on the visual diagnosis of cell type with precision or accuracy, especially when multiple features are associated.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://drive.google.com/drive/folders/13_pVAoGwxkPnpD5NIgwpOH95n9nQo64Q?usp=drive_link" class="block-20" style="background-image: url('images/diploma.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-              	<div class="d-flex align-items-center mb-3 meta">
-	                <p class="mb-0">
-	                	<span class="mr-2">Oct 17, 2024</span>
-	                	<a href="#" class="mr-2">Admin</a>
-	                	<a href="#contact-section" class="meta-chat"><span class="icon-chat"></span> </a>
-	                </p>
-                </div>
-                <h3 class="heading"><a href="volunteership-section">Certifications and Recognitions</a></h3>
-                <p>• Honored Listee, Marquis Who's Who (Issued March 2026)</p>
-                <p>• Google Advanced Data Analytics Professional Certification - Google Inc. (Expected April 2026)</p>
-                <p>• Python for Data Science, AI &amp; Development - IBM (Expected April 2026)</p>
-                <p>• Azure Administration Essential Training - Microsoft Corp</p>
-                <p><a href="https://www.rgitcess.in/#/team2020"target="_blank">• Computer Engineering Students Society(CESS)- Marketing Manager and Digital Creative Secretary</a></p>
-				<p><a href="https://www.mctrgit.ac.in/information-technology"target="_blank">• Association of Budding Technocrats(ABIT)- Marketing Manager and Digital Media Secretary</a></p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry">
-              <a href="https://www.instagram.com/perspectiveofasufi/"target="_blank" class="block-20" style="background-image: url('images/photog.png');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-              	<div class="d-flex align-items-center mb-3 meta">
-	                <p class="mb-0">
-	                	<span class="mr-2">October 18, 2024</span>
-	                	<a href="#" class="mr-2">Admin</a>
-	                	<a href="#contact-section" class="meta-chat"><span class="icon-chat"></span> </a>
-	                </p>
-                </div>
-                <h3 class="heading"><a href="https://www.instagram.com/perspectiveofasufi/"target="_blank">Photography and Writing</a></h3>
-                <p>I also like Photography and writing about philosophy and poetry, check out this page!</p>
-              </div>
-            </div>
-          </div>
-        </div>
+<section id="about">
+  <div class="wrap">
+    <p class="eyebrow">// 01 — about</p>
+    <h2>About me</h2>
+    <div class="about">
+      <figure class="portrait">
+        <img src="images/selfpic-sm.png" alt="Portrait of Rahheb Shaikh in a suit, on a phone call" width="531" height="640" loading="lazy" decoding="async">
+      </figure>
+      <div>
+        <p>Data Analyst with 3+ years of experience leading business intelligence solution design, developing dashboards and data visualizations, and delivering actionable insights to business leaders across cross-functional organizations. I hold an MS in Data Analytics &amp; Data Science from Northeastern University (3.8 GPA). Right now I'm also building two products of my own, Honar and Differoo.</p>
+        <ul class="facts">
+          <li><span>Location</span>Boston, MA (open to relocate)</li>
+          <li><span>Email</span><a href="mailto:shaikhrahheb@gmail.com">shaikhrahheb@gmail.com</a></li>
+          <li><span>Phone</span><a href="tel:+18572306232">+1 857-230-6232</a></li>
+        </ul>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-    	<div class="container">
-				<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="3">0</strong>
-                <span>Years of Experience</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="5">0</strong>
-                <span>Projects Completed</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="4">0</strong>
-                <span>Companies Worked With</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="2">0</strong>
-                <span>Startups Building</span>
-              </div>
-            </div>
-          </div>
-        </div>
+<section id="experience">
+  <div class="wrap">
+    <p class="eyebrow">// 02 — experience</p>
+    <h2>Where I've worked</h2>
+    <ol class="timeline">
+      <li class="card tl">
+        <div class="tl-head"><h3>Business Data Analyst Consultant</h3><span class="date">May 2025 – Present</span></div>
+        <p class="org">Phoenix Solutions Inc. <span>· Boston, MA (Remote)</span></p>
+        <p class="ctx">BI consulting across finance, operations and HR for client business units.</p>
+        <p class="chips"><span><b>50%</b> fewer ad-hoc requests</span><span><b>45%</b> less manual reporting</span><span><b>99%</b> reporting accuracy</span></p>
+        <ul><li>Led discovery sessions with business leaders to translate business questions into analysis plans and BI roadmaps, improving project delivery timelines by <strong>25%</strong> and boosting client satisfaction scores by <strong>20%</strong>.</li><li>Designed and deployed self-service Power BI dashboards tracking KPIs across finance, operations, and HR, standardizing reporting and cutting ad-hoc data requests by <strong>50%</strong>.</li><li>Developed automated Python and SQL workflows for recurring reporting cycles, cutting manual reporting time by <strong>45%</strong> and delivering consistent weekly insights to cross-functional stakeholders.</li><li>Implemented data validation and governance practices using dbt and Excel, ensuring <strong>99%</strong> accuracy in financial reporting and compliance deliverables.</li></ul>
+        <div class="more"><ul><li>Conducted root-cause analysis on reporting discrepancies and implemented controls that eliminated <strong>90%</strong> of recurring data errors.</li><li>Partnered with cross-functional teams to design KPI frameworks so executive reporting aligned with organizational priorities.</li><li>Wrote technical documentation and process flows to streamline knowledge transfer and onboarding of new analysts.</li></ul></div>
+        <p class="tags"><span>Power BI</span><span>SQL</span><span>Python</span><span>dbt</span><span>Excel</span><span>Tableau</span></p>
+      </li>
+      <li class="card tl">
+        <div class="tl-head"><h3>Product Analyst, Beta Release Associate (Founders Circle)</h3><span class="date">Sep 2025 – Jan 2026</span></div>
+        <p class="org">Formula Foundry <span>· Boston, MA</span></p>
+        <p class="ctx">Selected for the Founders Circle to evaluate a formula-first spreadsheet platform before public launch.</p>
+        <p class="chips"><span><b>Pre-launch</b> beta</span><span><b>Shipped</b> feedback</span></p>
+        <ul><li>Stress-tested the full feature suite (multi-line formula editor, global variables, AI assistant, Excel-to-Sheets translator, visual formula builder) on real-world datasets, surfacing edge cases standard QA missed.</li><li>Ran structured, data-informed feedback loops with the founding team that led to shipped improvements, including an expanded AI-assistant context window and UI changes that eased the move from Excel and Google Sheets.</li><li>Proposed approaches for big-data management and segmentation workflows, laying groundwork for enterprise-facing features.</li></ul>
+        <div class="more"><ul><li>Suggested and validated features bridging spreadsheet tooling and professional SQL/Python/BI workflows.</li></ul></div>
+        <p class="tags"><span>Product analytics</span><span>QA</span><span>Excel</span><span>Google Sheets</span></p>
+      </li>
+      <li class="card tl">
+        <div class="tl-head"><h3>Data Analyst</h3><span class="date">Oct 2024 – May 2025</span></div>
+        <p class="org">Rebecca Everlene Trust Company <span>· Chicago, IL (Remote)</span></p>
+        <p class="ctx">Data behind College ASPECTS, a platform helping students make college relocation and cost-of-attendance decisions.</p>
+        <p class="chips"><span><b>4,000+</b> organizations</span><span><b>10,000+</b> users</span><span><b>50%</b> faster reporting</span></p>
+        <ul><li>Extracted and analyzed data from <strong>4,000+</strong> organizations using Python and SQL, achieving <strong>98%</strong> data accuracy.</li><li>Designed and maintained Power BI dashboards and Excel BI tools tracking performance metrics for <strong>10,000+</strong> users.</li><li>Developed automated pipelines integrating multi-source datasets, improving data reliability by <strong>95%</strong> and reducing reporting turnaround time by <strong>50%</strong>.</li></ul>
+        <div class="more"><ul><li>Partnered with developers and researchers on data-driven strategies that improved STEAM program support by <strong>25%</strong> for <strong>500+</strong> students.</li><li>Ran data-quality audits and wrote validation scripts to keep data compliant with internal standards.</li><li>Produced ad-hoc reports for leadership to respond quickly to policy and funding changes, and documented data-migration work.</li></ul></div>
+        <p class="tags"><span>Python</span><span>SQL</span><span>Power BI</span><span>Excel</span><span>Tableau</span><span>BeautifulSoup</span></p>
+      </li>
+      <li class="card tl">
+        <div class="tl-head"><h3>Data Analyst &amp; Scientist (Internship)</h3><span class="date">Oct 2023 – May 2024</span></div>
+        <p class="org">Taxgpt.ca <span>· Ottawa, Canada (Remote)</span></p>
+        <p class="ctx">Co-op with an AI tax-assistant startup, analyzing 11,500+ real user tax queries.</p>
+        <p class="chips"><span><b>40%</b> better relevance</span><span><b>11,500+</b> queries</span><span><b>15%</b> fewer misclassifications</span></p>
+        <ul><li>Built an AI-powered retrieval-augmented generation (RAG) pipeline using LangChain and the OpenAI API, improving query search relevance by <strong>40%</strong>.</li><li>Applied NLP topic modeling (LDA, NMF) to segment <strong>11,500+</strong> user queries into <strong>7</strong> categories, boosting retrieval efficiency by <strong>35%</strong>.</li><li>Built end-to-end Python pipelines for preprocessing and statistical modeling (pandas, NumPy, NLTK), reducing manual data cleaning time by <strong>45%</strong>.</li></ul>
+        <div class="more"><ul><li>Tuned LDA topic models to a coherence score of <strong>0.512</strong> for interpretable topics.</li><li>Ran error analysis on NLP outputs and iterated models, reducing misclassification by <strong>15%</strong>.</li><li>Built <strong>10+</strong> Tableau and Seaborn visualizations that improved executive reporting efficiency by <strong>30%</strong>.</li><li>Worked with engineers to productionize models and documented workflows for reproducibility.</li></ul></div>
+        <p class="tags"><span>LangChain</span><span>OpenAI API</span><span>RAG</span><span>NLP</span><span>Python</span><span>Tableau</span><span>Airflow</span></p>
+      </li>
+      <li class="card tl">
+        <div class="tl-head"><h3>Data &amp; Business Analyst</h3><span class="date">Mar 2021 – Aug 2022</span></div>
+        <p class="org">Textile Manufacturing Co. <span>· Mumbai, India</span></p>
+        <p class="ctx">Modernized a family-scale textile business&#x27;s operations through the COVID-19 lockdowns.</p>
+        <p class="chips"><span><b>30%</b> less inventory waste</span><span><b>17 → 23</b> clients</span><span><b>40%</b> post-lockdown growth</span></p>
+        <ul><li>Analyzed large-scale sales and inventory datasets on AWS (RDS, S3) and BigQuery, improving operational decision-making efficiency by <strong>40%</strong>.</li><li>Implemented Snowflake as a cloud data warehouse and built unified Power BI dashboards, reducing inventory waste by <strong>30%</strong> and cutting order processing times by <strong>25%</strong>.</li><li>Used Salesforce CRM and customer segmentation to grow the client base from <strong>17</strong> to <strong>23</strong> and raise profit margins by <strong>2%</strong> per unit.</li></ul>
+        <div class="more"><ul><li>Replaced paper-based inventory tracking with SQL databases and dashboards.</li><li>Applied Apache Spark and dbt for supply-chain analytics, cutting shipment times from 1–2 weeks to <strong>1–2 days</strong>.</li><li>Helped stabilize and grow the business by <strong>40%</strong> after lockdown, re-entering Middle Eastern and Southeast Asian markets and securing <strong>6</strong> new local clients.</li></ul></div>
+        <p class="tags"><span>AWS</span><span>BigQuery</span><span>Snowflake</span><span>Power BI</span><span>Salesforce</span><span>Spark</span></p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="building">
+  <div class="wrap">
+    <p class="eyebrow">// building</p>
+    <h2>Building now</h2>
+    <div class="grid2">
+      <article class="card build">
+        <p class="live"><i class="dot" aria-hidden="true"></i>in progress</p>
+        <h3>Honar</h3>
+        <p class="org">Founder &amp; Backend Developer</p>
+        <p>A LinkedIn-style platform connecting laborers with employers across the US, India and Saudi Arabia. Designing API, database schema and authentication.</p>
+      </article>
+      <article class="card build">
+        <p class="live"><i class="dot" aria-hidden="true"></i>in progress</p>
+        <h3>Differoo</h3>
+        <p class="org">Founder</p>
+        <p>Building an offline, no-AI text classifier and portable personal knowledge graph ("memory system") that runs locally, lean enough for a phone.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <p class="eyebrow">// 03 — projects</p>
+    <h2>Selected projects</h2>
+    <div class="projects">
+      <article class="card proj feat">
+        <div class="thumb gen" aria-hidden="true"><span class="ini">AML</span><i style="--h:30%"></i><i style="--h:55%"></i><i style="--h:40%"></i><i style="--h:80%"></i><i style="--h:60%"></i><i style="--h:95%"></i></div>
+        <div class="proj-top"><div><span class="badge">Featured</span><h3>AML Transaction Risk Modeling System</h3><p class="sub">End-to-end financial-crime risk pipeline</p></div><a class="icon-btn" href="https://github.com/rybushaikh/aml-risk-modeling" target="_blank" rel="noopener" aria-label="AML Transaction Risk Modeling System on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg></a></div>
+        <p class="chips"><span><b>0.99</b> ROC-AUC</span><span><b>92%</b> anomaly accuracy</span><span><b>18,707</b> SDN entries</span></p>
+        <ul class="bl"><li>Encoded BSA/AML typologies (structuring/smurfing, $10K CTR thresholds, FATF high-risk jurisdictions) as rule-based flags, then used them as weak-supervision labels for ML.</li><li>Isolation Forest anomaly detection (<strong>92%</strong> accuracy) and XGBoost classification (ROC-AUC <strong>0.99</strong>) over <strong>50,000</strong> transactions for 1,000 customers.</li><li>Fuzzy-matched customers against the live U.S. Treasury OFAC SDN list (<strong>18,707</strong> entries) with RapidFuzz.</li></ul>
+        <div class="more"><ul><li>Composite weighted risk score sorts customers into four action tiers: Critical 49 (SAR filing), High 84 (enhanced due diligence), Medium 167 (monitoring), Low 700.</li></ul></div>
+        <p class="cs-link"><a class="link" href="aml.html">Read case study →</a></p>
+        <p class="tags"><span>Python</span><span>XGBoost</span><span>Isolation Forest</span><span>RapidFuzz</span><span>scikit-learn</span></p>
+      </article>
+      <article class="card proj feat">
+        <div class="thumb gen" aria-hidden="true"><span class="ini">MF</span><i style="--h:70%"></i><i style="--h:45%"></i><i style="--h:60%"></i><i style="--h:35%"></i><i style="--h:50%"></i><i style="--h:85%"></i></div>
+        <div class="proj-top"><div><span class="badge">Featured</span><h3>Media Fear Research</h3><p class="sub">Independent research paper</p></div><a class="icon-btn" href="https://github.com/rybushaikh/Media-Fear-Research" target="_blank" rel="noopener" aria-label="Media Fear Research on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg></a></div>
+        <p class="chips"><span><b>3</b> countries</span><span><b>35</b> years</span><span><b>1</b> structural break (2008)</span></p>
+        <ul class="bl"><li>Asks whether modern media makes people feel more threatened than the world warrants, across USA, UK and India, 1990–2024, with 2008 (mass social-media adoption) as the structural break.</li><li>Built an NLP fear-scoring pipeline calibrated against a hand-labelled codebook, auditing source composition by year before making any trend claim.</li><li>Key finding: once headline length was controlled, only cost-of-living fear showed a real rise.</li></ul>
+        
+        <p class="cs-link"><a class="link" href="media-fear.html">Read case study →</a></p>
+        <p class="tags"><span>Python</span><span>NLP</span><span>Statistics</span><span>Research design</span></p>
+      </article>
+      <article class="card proj">
+        <div class="thumb gen" aria-hidden="true"><span class="ini">MC</span><i style="--h:45%"></i><i style="--h:70%"></i><i style="--h:35%"></i><i style="--h:90%"></i><i style="--h:55%"></i><i style="--h:75%"></i></div>
+        <div class="proj-top"><div><h3>Medicare Claims Analytics Platform</h3><p class="sub">End-to-end healthcare analytics pipeline</p></div><a class="icon-btn" href="https://github.com/rybushaikh/Healthcare-Claims-Analytics" target="_blank" rel="noopener" aria-label="Medicare Claims Analytics Platform on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg></a></div>
+        <p class="chips"><span><b>857K</b> claims</span><span><b>$863.8M</b> spend</span><span><b>70.9%</b> spend from top 20%</span></p>
+        <ul class="bl"><li>Processed <strong>857,563</strong> CMS Medicare claims across 116,352 beneficiaries (<strong>$863.8M</strong> in spend) into a normalized 6-table PostgreSQL schema, fixing duplicate claims, date errors and cost outliers.</li><li>SQL window functions and percentile risk tiering found a <strong>23.2%</strong> 30-day readmission rate and $1,406.53 average PMPM; the top 20% of patients drove <strong>70.9%</strong> of spend.</li><li>Engineered <strong>5</strong> SQL query patterns (window functions, percentile-based risk tiering); circulatory conditions accounted for <strong>21.7%</strong> of costs.</li></ul>
+        <div class="more"><ul><li>Built a 30-day readmission model (Logistic Regression, Random Forest) on 17 engineered features and a composite risk score producing a care-management priority list; the very-high-risk 5% of patients account for 34.9% of spend.</li><li>Scales on AWS: S3 (raw + parquet), Glue PySpark ETL, Athena queries; Power BI reporting.</li></ul></div>
+        <p class="tags"><span>Python</span><span>PostgreSQL</span><span>AWS S3</span><span>Glue</span><span>Athena</span><span>Power BI</span></p>
+      </article>
+      <article class="card proj">
+        <div class="thumb"><img src="images/proj-nu.jpg" alt="Tableau dashboard screenshot: Sustainability and Climate Justice dashboard with faculty tree map, keyword bubbles and bar charts" width="1200" height="675" loading="lazy" decoding="async"></div>
+        <div class="proj-top"><div><h3>NU Sustainability &amp; Climate Justice Dashboard</h3><p class="sub">Capstone, Northeastern University</p></div><a class="icon-btn" href="https://github.com/rybushaikh/NU-Sustainability-and-Climate-Justice-Dashboard" target="_blank" rel="noopener" aria-label="NU Sustainability &amp; Climate Justice Dashboard on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg></a></div>
+        <p class="chips"><span><b>2,500+</b> profiles</span><span><b>12</b> visualizations</span><span><b>23%</b> keyword coverage</span></p>
+        <ul class="bl"><li>Built a Selenium + BeautifulSoup crawler collecting <strong>2,500+</strong> faculty profiles across 9 Northeastern colleges; cleaned the data in R.</li><li>Keyword matching identified <strong>450+</strong> faculty engaged in climate-related research; only <strong>23%</strong> of faculty descriptions mentioned sustainability keywords.</li><li>Designed a Tableau dashboard with <strong>12</strong> interactive visualizations (tree maps, packed bubbles, keyword histograms) used for digital-outreach and research-alignment planning.</li><li>Delivered institutional insights to stakeholders identifying research concentration gaps across colleges.</li></ul>
+        
+        <p class="tags"><span>Python</span><span>Selenium</span><span>R</span><span>Tableau</span></p>
+      </article>
+      <article class="card proj">
+        <div class="thumb gen" aria-hidden="true"><span class="ini">RS</span><i style="--h:85%"></i><i style="--h:60%"></i><i style="--h:70%"></i><i style="--h:40%"></i><i style="--h:55%"></i><i style="--h:30%"></i></div>
+        <div class="proj-top"><div><h3>Retail Customer Segmentation &amp; Sales Analytics</h3><p class="sub">End-to-end data analysis</p></div><a class="icon-btn" href="https://github.com/rybushaikh/Customer_segmentation" target="_blank" rel="noopener" aria-label="Retail Customer Segmentation &amp; Sales Analytics on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg></a></div>
+        <p class="chips"><span><b>90,000+</b> transactions</span><span><b>5</b> customer tiers</span></p>
+        <ul class="bl"><li>Analyzed <strong>90,000+</strong> shopping-mall transactions joined with holiday and weather data to see how outside context shifts purchasing.</li><li>RFM (Recency, Frequency, Monetary) segmentation and clustering produced <strong>five</strong> customer tiers with targeted marketing and inventory recommendations.</li></ul>
+        
+        <p class="tags"><span>Python</span><span>RFM</span><span>Clustering</span></p>
+      </article>
+      <article class="card proj">
+        <div class="thumb gen" aria-hidden="true"><span class="ini">MH</span><i style="--h:60%"></i><i style="--h:40%"></i><i style="--h:80%"></i><i style="--h:50%"></i><i style="--h:65%"></i><i style="--h:85%"></i></div>
+        <div class="proj-top"><div><h3>Mental Health Predictive Analytics</h3><p class="sub">Machine-learning project</p></div><a class="icon-btn" href="https://github.com/rybushaikh/Mental-Health-project" target="_blank" rel="noopener" aria-label="Mental Health Predictive Analytics on GitHub"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg></a></div>
+        <p class="chips"><span><b>83%</b> accuracy</span></p>
+        <ul class="bl"><li>Cleaned and explored a multi-variable health dataset (mental health, physical activity, COVID-19 status, demographics) with hypothesis testing before modeling.</li><li>Logistic Regression and Random Forest models predict depressive-disorder risk with <strong>83%</strong> accuracy, using feature engineering, imputation and cross-validation.</li></ul>
+        <div class="more"><ul><li>Communicated key risk factors (sleep, stress, physical activity) to non-technical audiences with matplotlib and Seaborn.</li></ul></div>
+        <p class="tags"><span>Python</span><span>scikit-learn</span><span>Seaborn</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <p class="eyebrow">// 04 — skills</p>
+    <h2>Toolkit</h2>
+    <div class="grid2">
+      <div class="card"><h3>Data Analysis &amp; Querying</h3><p class="tags"><span>SQL (MySQL, PostgreSQL)</span><span>Python (pandas, NumPy)</span><span>R</span><span>Excel (Power Query, Pivot Tables)</span><span>A/B Testing</span><span>Statistics</span><span>Regression Analysis</span></p></div>
+      <div class="card"><h3>Business Intelligence &amp; Visualization</h3><p class="tags"><span>Power BI</span><span>Tableau</span><span>Looker</span><span>matplotlib</span><span>Seaborn</span><span>Alteryx</span><span>DOMO</span><span>Dashboard Development</span><span>BI Solution Design</span></p></div>
+      <div class="card"><h3>Cloud &amp; Data Engineering</h3><p class="tags"><span>AWS (RDS, S3)</span><span>Google BigQuery</span><span>Snowflake</span><span>Azure</span><span>dbt</span><span>Apache Airflow</span><span>Spark</span><span>Databricks</span><span>Data Warehouse Modeling</span></p></div>
+      <div class="card"><h3>Analytics &amp; Stakeholder Delivery</h3><p class="tags"><span>Discovery Sessions</span><span>Requirements Scoping</span><span>Cross-functional Collaboration</span><span>Actionable Insights</span><span>Executive Presentations</span><span>Process Documentation</span></p></div>
+      <div class="card"><h3>Machine Learning &amp; AI</h3><p class="tags"><span>scikit-learn</span><span>XGBoost</span><span>NLP (NLTK)</span><span>LangChain</span><span>OpenAI API</span><span>Hugging Face Transformers</span><span>RAG Pipelines</span><span>Anomaly Detection</span></p></div>
+      <div class="card"><h3>Collaboration &amp; Tools</h3><p class="tags"><span>Git/GitHub</span><span>Agile/Scrum</span><span>Jira</span><span>Cross-functional Stakeholder Communication</span><span>Data Governance</span><span>End-user Documentation</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <p class="eyebrow">// 05 — education &amp; recognition</p>
+    <h2>Education &amp; recognition</h2>
+    <div class="grid2">
+      <article class="card">
+        <h3>MS Data Analytics &amp; Data Science</h3>
+        <p class="org">Northeastern University, Boston <span>· May 2024</span></p>
+        <p>GPA <strong>3.8/4.0</strong></p>
+      </article>
+      <article class="card">
+        <h3>BE Information Technology</h3>
+        <p class="org">University of Mumbai <span>· Mar 2021</span></p>
+        <p>GPA <strong>8.2/10</strong></p>
+      </article>
+      <article class="card">
+        <h3>Publication</h3>
+        <p>"Detection of Dermatological Disorders through Image Processing and Machine Learning" (2021)</p>
+        <p><a class="link" href="https://drive.google.com/drive/folders/13_pVAoGwxkPnpD5NIgwpOH95n9nQo64Q?usp=drive_link" target="_blank" rel="noopener">Read the paper <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg></a></p>
+      </article>
+      <article class="card">
+        <h3>Recognition &amp; certifications</h3>
+        <ul class="plain">
+          <li>Honored Listee, Marquis Who's Who (Issued Mar 2026 · valid through Dec 2029)</li>
+          <li>Google Advanced Data Analytics Professional Certificate (expected Dec 2026)</li>
+          <li>Python for Data Science, AI &amp; Development — IBM (expected Dec 2026)</li>
+          <li>Azure Administration Essential Training — Microsoft</li>
+        </ul>
+      </article>
+      <article class="card wide">
+        <h3>Leadership</h3>
+        <ul class="plain">
+          <li>Marketing Manager &amp; Digital Creative Secretary, Computer Engineering Students Society (CESS)</li>
+          <li>Marketing Manager &amp; Digital Media Secretary, ABIT</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="beyond">
+  <div class="wrap">
+    <div class="card beyond">
+      <img src="images/photog-sm.jpg" alt="Crystal-ball photograph of a forest at sunset" width="1000" height="978" loading="lazy" decoding="async">
+      <div>
+        <p class="eyebrow">// beyond work</p>
+        <h3>Photography and words</h3>
+        <p>I take photographs and write on philosophy and poetry.</p>
+        <p><a class="link" href="https://www.instagram.com/perspectiveofasufi/" target="_blank" rel="noopener">@perspectiveofasufi on Instagram <svg class="ic" aria-hidden="true"><use href="#i-ext"/></svg></a></p>
       </div>
-    </section>
+    </div>
+  </div>
+</section>
 
-    <section class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<div class="container">
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>I'm currently<span>Available</span> for full-time opportunities</h2>
-						<p>Contact me through email</p>
-						<p class="mb-0"><a href="mailto:shaikhrahheb@gmail.com" target="_blank" class="btn btn-primary py-3 px-5">shaikhrahheb@gmail.com</a></p>
-					</div>
-				</div>
-			</div>
-		</section>
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="eyebrow">// 06 — contact</p>
+    <h2 class="big">Let's work together.</h2>
+    <p class="lead">Open to full-time data analyst, BI and data science roles.</p>
+    <button class="btn btn-primary btn-lg" id="copy" type="button" data-email="shaikhrahheb@gmail.com">
+      <svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg><span id="copy-label">shaikhrahheb@gmail.com</span>
+    </button>
+    <p class="sr" id="copy-live" role="status" aria-live="polite"></p>
+    <p class="contact-links">
+      <a class="link" href="https://www.linkedin.com/in/rahheb-shaikh" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-in"/></svg>LinkedIn</a>
+      <a class="link" href="https://github.com/rybushaikh" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a>
+      <a class="link" href="tel:+18572306232"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>+1 857-230-6232</a>
+    </p>
+  </div>
+</section>
+</main>
 
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Feel free to hit me up on any of these platforms</p>
-          </div>
-        </div>
-
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-linkedin"></span>
-          		</div>
-          		<h3 class="mb-4">Linkedin</h3>
-	            <p><a href="https://www.linkedin.com/in/rahheb-shaikh"target="_blank">linkedin.com/in/rahheb-shaikh</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel:+18572306232">+1.857.230.6232</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:shaikhrahheb@gmail.com"target="_blank">shaikhrahheb@gmail.com</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-github"></span>
-          		</div>
-          		<h3 class="mb-4">Github</h3>
-	            <p><a href="https://github.com/rybushaikh"target="_blank">github.com/rybushaikh</a></p>
-	          </div>
-          </div>
-        </div>
-
-      <!--   <div class="row no-gutters block-9">
-          <div class="col-md-6 order-md-last d-flex">
-            <form action="#" class="bg-light p-4 p-md-5 contact-form">
-              <div class="form-group">
-                <input type="text" class="form-control" placeholder="Your Name">
-              </div>
-              <div class="form-group">
-                <input type="text" class="form-control" placeholder="Your Email">
-              </div>
-              <div class="form-group">
-                <input type="text" class="form-control" placeholder="Subject">
-              </div>
-              <div class="form-group">
-                <textarea name="" id="" cols="30" rows="7" class="form-control" placeholder="Message"></textarea>
-              </div>
-              <div class="form-group">
-                <input type="submit" value="Send Message" class="btn btn-primary py-3 px-5">
-              </div>
-            </form>
-          
-          </div> -->
-
-          <div class="col-md-6 d-flex">
-          	<div class="img" style="background-image: url(images/about.jpg);"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-		
-
-    <footer class="ftco-footer ftco-section">
-      <div class="container">
-        <div class="row mb-5">
-          <div class="col-md">
-            <div class="ftco-footer-widget mb-4">
-              <h2 class="ftco-heading-2">About</h2>
-              <p>This is my portfolio website and all the information regarding my socials can be found here</p>
-              <ul class="ftco-footer-social list-unstyled float-md-left float-lft mt-5">
-                <li class="ftco-animate"><a href="https://www.linkedin.com/in/rahheb-shaikh/"><span class="icon-linkedin"></span></a></li>
-                <li class="ftco-animate"><a href="mailto:shaikhrahheb@gmail.com"><span class="icon-envelope"></span></a></li>
-                <li class="ftco-animate"><a href="https://www.instagram.com/perspectiveofasufi/"target="_blank"><span class="icon-instagram"></span></a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md">
-            <div class="ftco-footer-widget mb-4 ml-md-4">
-              <h2 class="ftco-heading-2">Links</h2>
-              <ul class="list-unstyled">
-                <li><a href="#home-section"><span class="icon-long-arrow-right mr-2"></span>Home</a></li>
-                <li><a href="#about-section"><span class="icon-long-arrow-right mr-2"></span>About</a></li>
-                <li><a href="#services-section"><span class="icon-long-arrow-right mr-2"></span>Services</a></li>
-                <li><a href="#projects-section"><span class="icon-long-arrow-right mr-2"></span>Projects</a></li>
-                <li><a href="#contact-section"><span class="icon-long-arrow-right mr-2"></span>Contact</a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md">
-             <div class="ftco-footer-widget mb-4">
-              <h2 class="ftco-heading-2">Services</h2>
-              <ul class="list-unstyled">
-                <li><a href="#projects-section"><span class="icon-long-arrow-right mr-2"></span>Data Analysis</a></li>
-                <li><a href="#projects-section"><span class="icon-long-arrow-right mr-2"></span>Data Science</a></li>
-                <li><a href="#projects-section"><span class="icon-long-arrow-right mr-2"></span>Business Intelligence</a></li>
-                <li><a href="#projects-section"><span class="icon-long-arrow-right mr-2"></span>Machine Learning</a></li>
-                <li><a href="#projects-section"><span class="icon-long-arrow-right mr-2"></span>Data Visualization</a></li>
-              </ul>
-            </div>
-          </div>
-          <div class="col-md">
-            <div class="ftco-footer-widget mb-4">
-            	<h2 class="ftco-heading-2">Have a Questions?</h2>
-            	<div class="block-23 mb-3">
-	              <ul>
-	                <li><span class="icon icon-map-marker"></span><span class="text">Boston, Massachusetts, USA</span></li>
-	                <li><a href="tel:+18572306232"><span class="icon icon-phone"></span><span class="text">+1(857)230-6232</span></a></li>
-	                <li><a href="mailto:shaikhrahheb@gmail.com" target="_blank"><span class="icon icon-envelope"></span><span class="text">shaikhrahheb@gmail.com</span></a></li>
-	              </ul>
-	            </div>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-md-12 text-center">
-
-            <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-  <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-          </div>
-        </div>
-      </div>
-    </footer>
-    
-  
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-    
-  </body>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>© <span id="year">2026</span> Rahheb Shaikh · Built from scratch</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="script.js"></script>
+<script data-goatcounter="https://rybushaikh.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
 </html>
