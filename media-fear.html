@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Media Fear Research — Rahheb Shaikh</title>
-<meta name="description" content="Independent research on whether news media amplifies fear beyond real-world risk, across USA, UK and India, 1990–2024.">
+<title>Fear in the Headlines — Rahheb Shaikh</title>
+<meta name="description" content="Independent research on whether the news became more frightening after COVID-19: 3.35 million headlines from the NYT, the Guardian and ABC News Australia.">
 <meta name="theme-color" content="#0b0d12">
 
 <link rel="canonical" href="https://rybushaikh.github.io/media-fear.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rahheb Shaikh">
-<meta property="og:title" content="Media Fear Research — Rahheb Shaikh">
-<meta property="og:description" content="Independent research on whether news media amplifies fear beyond real-world risk, across USA, UK and India, 1990–2024.">
+<meta property="og:title" content="Fear in the Headlines — Rahheb Shaikh">
+<meta property="og:description" content="Independent research on whether the news became more frightening after COVID-19: 3.35 million headlines from the NYT, the Guardian and ABC News Australia.">
 <meta property="og:url" content="https://rybushaikh.github.io/media-fear.html">
 <meta property="og:image" content="https://rybushaikh.github.io/images/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Media Fear Research — Rahheb Shaikh">
-<meta name="twitter:description" content="Independent research on whether news media amplifies fear beyond real-world risk, across USA, UK and India, 1990–2024.">
+<meta name="twitter:title" content="Fear in the Headlines — Rahheb Shaikh">
+<meta name="twitter:description" content="Independent research on whether the news became more frightening after COVID-19: 3.35 million headlines from the NYT, the Guardian and ABC News Australia.">
 <meta name="twitter:image" content="https://rybushaikh.github.io/images/og.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23ffbd39'%3ER%3C/text%3E%3C/svg%3E">
 <script>
@@ -75,19 +75,20 @@ document.documentElement.setAttribute('data-theme',t);})();
 <main id="main">
 <section class="cs-head" id="top"><div class="wrap">
 <a class="crumb" href="index.html#projects">← All projects</a>
-<p class="eyebrow">// case study — independent research paper</p>
-<h1 class="cs-title">Media Fear Research</h1>
-<p class="lead">Does modern media make people feel more threatened than the world warrants?</p>
-<dl class="stats cs-stats"><div><dt>countries</dt><dd>3</dd></div><div><dt>headline span</dt><dd>1990–2024</dd></div><div><dt>structural break</dt><dd>2008</dd></div><div><dt>fear with a real rise</dt><dd>1</dd></div></dl>
+<p class="eyebrow">// case study — independent research</p>
+<h1 class="cs-title">Fear in the Headlines</h1>
+<p class="lead">Did the news become more frightening after COVID-19, and why?</p>
+<dl class="stats cs-stats"><div><dt>headlines</dt><dd>3.35M</dd></div><div><dt>sealed-test agreement</dt><dd>κ .93</dd></div><div><dt>NYT scary share since 2017</dt><dd>+2.4 pts</dd></div><div><dt>of the rise is agenda</dt><dd>~93%</dd></div></dl>
 </div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 01 — problem</p><h2>Problem</h2><p>Has modern media infrastructure made people feel more threatened than the world actually warrants?</p><p>Scope: USA, UK and India, 1990–2024 (India 2000–2024), with a structural break at 2008, when social media became mass-adopted.</p></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 02 — data</p><h2>Data</h2><p>Daily news headlines for each country.</p></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 03 — approach</p><h2>Approach</h2><ol class="steps"><li><h3>Phased notebook pipeline</h3><p>A validation phase must pass before any analysis runs.</p></li><li><h3>Fear scoring</h3><p>Headlines are fear-scored with an NLP pipeline.</p></li><li><h3>Calibrate to a human scale</h3><p>Scoring is calibrated against a hand-labelled codebook written by the author. The author rates fear noticeably calmer than AI raters, so scores were calibrated to the human scale.</p></li><li><h3>Audit sources before trends</h3><p>Source composition is audited year by year before any trend claim. A missed shift in sources, such as blogs entering a newspaper's feed, can fake a trend.</p></li><li><h3>Control for headline length</h3><p>Headline length is matched so longer headlines don't read as scarier ones.</p></li></ol></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 04 — results</p><h2>Results</h2><ul class='plain'><li>Most apparent rises in fear disappeared once headline length was matched.</li><li>Only <strong>cost-of-living</strong> fear showed a real rise.</li><li>A money-fear score did not hold up.</li></ul><div class='callout'><strong>Lesson.</strong> Label quality is the ceiling — a model can't be more accurate than the labels it's judged against.</div></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 05 — what I'd do next</p><h2>What I'd do next</h2><ul class='plain'><li>Extend the work with historical debates and speeches, to build better-calibrated models.</li></ul></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 06 — tech stack</p><h2>Tech stack</h2><p class="tags"><span>Python</span><span>pandas</span><span>NLP</span><span>Statistics</span><span>Jupyter</span></p></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 07 — code</p><h2>Code</h2>
-<p><a class="btn btn-primary" href="https://github.com/rybushaikh/Media-Fear-Research" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>View on GitHub</a> <a class="btn btn-ghost" href="index.html#projects">← All projects</a></p></div></section>
+<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 01 — question</p><h2>Question</h2><p>Did the news become more frightening after COVID-19, and why?</p></div></section>
+<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 02 — data</p><h2>Data</h2><p>3.35 million headlines.</p><ul class='plain'><li>New York Times, 2003–2026</li><li>The Guardian, 2003–2026</li><li>ABC News Australia, 2003–2021</li></ul></div></section>
+<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 03 — method</p><h2>Method</h2><ol class="steps"><li><h3>Written 0–3 fear codebook</h3><p>Centred on danger to life and safety, defined by one reader.</p></li><li><h3>Compact sentence model</h3><p>MiniLM (~90 MB, runs offline), distilled from a larger teacher trained on ~3,900 labelled headlines.</p></li><li><h3>Sealed test sets</h3><p>Quadratic-weighted κ .93 on 2003–21 news and .88 on 2022–26 news.</p></li><li><h3>Data audit</h3><p>Found blog posts, same-day repeats and non-news sections in the NYT base; main results use a corrected base.</p></li><li><h3>Shift-share decomposition</h3><p>Separates agenda (what's covered) from framing (how scary it sounds).</p></li><li><h3>Headline-length check</h3><p>NYT headlines grew from ~7 to ~10 words, which inflates naive trends.</p></li></ol></div></section>
+<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 04 — results</p><h2>Results</h2><ul class='plain'><li>NYT scary share rose from <strong>8.2%</strong> (2017–19) to <strong>10.7%</strong> (2024–26), <strong>+2.4 points</strong> (95% CI 2.1–2.7).</li><li>The Guardian rose <strong>3.0 points</strong> (CI 1.9–3.9).</li><li>The rise survives evening out headline length (NYT 8.2 → 10.2).</li><li>War and disaster coverage rose from about 1 in 7 to about 1 in 5 NYT news headlines, and ~<strong>93%</strong> of the rise since 2017 is agenda rather than framing.</li><li>COVID produced a temporary health-fear spike that faded by 2024.</li><li>Scary coverage moves in waves: war and disaster were already 18% in 2003–06.</li><li>Money: only cost-of-living headlines rose once length was held fixed (NYT 0.42% → 0.81%); job-loss and market-fall coverage did not.</li></ul></div></section>
+<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 05 — lessons</p><h2>Lessons</h2><div class='callout'><strong>Label quality is the ceiling.</strong></div><div class='callout'><strong>Profile the data before trusting a trend:</strong> a change in headline length or source mix can fake one.</div></div></section>
+<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 06 — what i'd do next</p><h2>What I'd do next</h2><ul class='plain'><li>Add income data and survey mood.</li><li>Separate events from coverage.</li><li>Build a working money-worry score.</li><li>Add more outlets.</li></ul></div></section>
+<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 07 — tech stack</p><h2>Tech stack</h2><p class="tags"><span>Python</span><span>PyTorch / sentence-transformers (MiniLM)</span><span>pandas</span><span>Statistics</span></p></div></section>
+<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 08 — code</p><h2>Code</h2>
+<p><a class="btn btn-primary" href="https://github.com/rybushaikh/fear-in-the-headlines" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>View on GitHub</a> <a class="btn btn-ghost" href="index.html#projects">← All projects</a></p></div></section>
 </main>
 <footer class="foot">
   <div class="wrap foot-in">

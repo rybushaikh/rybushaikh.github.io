@@ -224,3 +224,11 @@ td strong{color:var(--accent-text)}
 .callout{margin-top:20px;padding:18px 20px;border-left:3px solid var(--accent);background:var(--glow);border-radius:0 12px 12px 0;font-size:17px}
 .nf{min-height:70vh;display:flex;align-items:center}
 .mono404{font:700 clamp(96px,22vw,200px)/1 var(--mono);color:var(--accent-text);letter-spacing:-.04em;margin:8px 0 12px}
+
+/* round 4: sub-engagements */
+.sub-eng{margin-top:20px;padding-top:18px;border-top:1px dashed var(--border)}
+.sub-eng h4{font-size:16px;font-weight:600;margin:0;color:var(--accent-text)}
+.sub-eng .org{margin-bottom:4px}
+.org a{text-decoration:none;border-bottom:1px solid var(--border)}
+.org a:hover{color:var(--accent-text);border-bottom-color:var(--accent)}
+.build .result{border-left:2px solid var(--accent);padding-left:12px}

@@ -79,7 +79,7 @@ if('IntersectionObserver' in window&&!reduce){
 }
 
 // rotating role
-var roles=['Data Analyst','BI Developer','Data Scientist'],rEl=$('#role');
+var roles=['Data Analyst','Analytics Engineering','Machine Learning'],rEl=$('#role');
 if(rEl&&!reduce){
   var ri=0,ci=roles[0].length,del=true;
   function loop(){
