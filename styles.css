@@ -232,3 +232,20 @@ td strong{color:var(--accent-text)}
 .org a{text-decoration:none;border-bottom:1px solid var(--border)}
 .org a:hover{color:var(--accent-text);border-bottom-color:var(--accent)}
 .build .result{border-left:2px solid var(--accent);padding-left:12px}
+
+/* round 6: STAR stories, what I bring */
+.star{margin:0 0 12px;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg)}
+.star h5,.more .xh{font:500 13px var(--mono);color:var(--accent-text);margin:0 0 8px}
+.more .xh{margin:14px 0 6px}
+.star p{margin:0 0 6px;font-size:15px}
+.star b{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-right:8px}
+.star ul{margin:0 0 6px;padding-left:18px}
+.star li{margin-bottom:4px;font-size:15px}
+.star strong,.more>p strong{color:var(--accent-text);background:var(--glow);padding:0 4px;border-radius:4px}
+.more>p{color:var(--muted);margin:10px 0}
+.bring{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.bring ul{margin:12px 0 0;padding-left:18px}
+.bring li{margin-bottom:8px}
+.bring a{text-decoration:none;color:var(--text)}
+.bring a:hover{color:var(--accent-text)}
+.bring strong{color:var(--accent-text)}

@@ -49,7 +49,7 @@ if('IntersectionObserver' in window){
 
 // reveals
 if('IntersectionObserver' in window&&!reduce){
-  var groups=['.cs-stats>div','.steps>li','.callout','.tbl','.about>*','.timeline>li','.grid2>*','.projects>*','.stats>div','.facts li','.beyond','.contact .wrap>*','section h2','section .eyebrow'];
+  var groups=['.bring>*','.cs-stats>div','.steps>li','.callout','.tbl','.about>*','.timeline>li','.grid2>*','.projects>*','.stats>div','.facts li','.beyond','.contact .wrap>*','section h2','section .eyebrow'];
   var els=[];
   groups.forEach(function(g){$$(g).forEach(function(el,i){
     if(el.closest('.hero')&&!el.closest('.stats'))return;
@@ -79,7 +79,7 @@ if('IntersectionObserver' in window&&!reduce){
 }
 
 // rotating role
-var roles=['Data Analyst','Analytics Engineering','Machine Learning'],rEl=$('#role');
+var roles=['Data Analyst','BI Analyst','Analytics Engineer','Product Analyst'],rEl=$('#role');
 if(rEl&&!reduce){
   var ri=0,ci=roles[0].length,del=true;
   function loop(){
@@ -95,7 +95,7 @@ if(rEl&&!reduce){
 $$('.more').forEach(function(m,i){
   var b=d.createElement('button');b.type='button';b.className='toggle';
   m.id='more-'+i;b.setAttribute('aria-controls',m.id);
-  function label(o){b.textContent=o?'Show less \u25B4':'Show more \u25BE';b.setAttribute('aria-expanded',o)}
+  function label(o){b.textContent=o?'Show less \u25B4':(m.dataset.label||'Show more')+' \u25BE';b.setAttribute('aria-expanded',o)}
   label(false);m.classList.add('collapsed');m.style.height='0px';
   b.addEventListener('click',function(){
     var open=b.getAttribute('aria-expanded')==='true';
