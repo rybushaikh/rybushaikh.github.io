@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Mental Health Predictive Analytics — Rahheb Shaikh</title>
+<meta name="description" content="Machine-learning project predicting depressive-disorder risk from health, activity and demographic variables with Logistic Regression and Random Forest (83% accuracy).">
+<meta name="theme-color" content="#0c1a24">
+
+<link rel="canonical" href="https://rybushaikh.github.io/mental-health.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rahheb Shaikh">
+<meta property="og:title" content="Mental Health Predictive Analytics — Rahheb Shaikh">
+<meta property="og:description" content="Machine-learning project predicting depressive-disorder risk from health, activity and demographic variables with Logistic Regression and Random Forest (83% accuracy).">
+<meta property="og:url" content="https://rybushaikh.github.io/mental-health.html">
+<meta property="og:image" content="https://rybushaikh.github.io/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mental Health Predictive Analytics — Rahheb Shaikh">
+<meta name="twitter:description" content="Machine-learning project predicting depressive-disorder risk from health, activity and demographic variables with Logistic Regression and Random Forest (83% accuracy).">
+<meta name="twitter:image" content="https://rybushaikh.github.io/images/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='2' width='36' height='36' rx='7' fill='%23e8662a'/%3E%3Crect x='5' y='5' width='30' height='30' rx='4' fill='none' stroke='%23efe2c4' stroke-opacity='.45' stroke-width='1'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='18' fill='%23efe2c4'%3ERS%3C/text%3E%3C/svg%3E">
+<script>
+(function(){var d=document.documentElement;d.className+=' js';var t;try{t=localStorage.getItem('theme')}catch(e){}
+if(t!=='light')t='dark';d.setAttribute('data-theme',t);
+var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light'?'#f4ecdc':'#0c1a24';})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="case">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="i-dl" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 9h11v11H9zM5 15V4h11"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="bg-veil" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html" aria-label="Rahheb Shaikh, home"><svg class="mono" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="7" fill="#e8662a"/><rect x="5" y="5" width="30" height="30" rx="4" fill="none" stroke="#efe2c4" stroke-opacity=".45"/><text x="20" y="27" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="18" fill="#efe2c4">RS</text></svg><span class="brand-name">Rahheb Shaikh</span></a>
+    <nav class="links" id="links" aria-label="Primary">
+      <a href="index.html#bring">Impact</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#how">How I work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#education">Education</a>
+      <a href="index.html#play">Quiz</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-act">
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch to day mode">
+        <svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        <svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+      </button>
+      <a class="btn btn-sm btn-primary resume-btn" href="images/Rahheb_Shaikh_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <button class="icon-btn menu-btn" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path class="m-open" d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="cs-head scene" id="top"><div class="wrap">
+<a class="crumb" href="index.html#projects">All projects</a>
+<p class="eyebrow">// case study — machine learning</p>
+<h1 class="cs-title">Mental Health Predictive Analytics</h1>
+<p class="lead">Which factors go with depressive-disorder risk, and how well can a model flag it?</p>
+<dl class="stats cs-stats"><div><dt>accuracy predicting depressive-disorder risk</dt><dd>83%</dd></div></dl>
+</div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 01 — why it exists</p><h2>Question</h2><p>The goal was to analyze a health-related dataset and gain insight into mental health: what patterns appear, and whether a model can predict depressive-disorder risk.</p></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 02 — what I used</p><h2>Data</h2><ul class='plain'><li>A multi-variable health dataset covering mental health, physical activity, smoking habits, COVID-19 status and demographics.</li><li>Cleaned for missing values, duplicates and data types.</li></ul></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 03 — how it works</p><h2>Approach</h2><ol class="steps"><li><h3>Explore</h3><p>Descriptive statistics and visualization to find patterns between variables.</p></li><li><h3>Test</h3><p>Hypothesis tests to check whether observed differences are significant.</p></li><li><h3>Model</h3><p>Logistic Regression and Random Forest, with feature engineering, imputation and cross-validation.</p></li><li><h3>Explain</h3><p>Key risk factors (sleep, stress, physical activity) shown to non-technical audiences with matplotlib and Seaborn.</p></li></ol></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 04 — what came out</p><h2>Results</h2><figure class="chart lg"><svg class="pc" viewBox="0 0 300 150" role="img" aria-label="Model accuracy of 83% for predicting depressive-disorder risk"><g transform="rotate(-90 70 75)"><circle class="arc bg" cx="70" cy="75" r="50" pathLength="1"/><circle class="arc fg" style="--f:0.83" cx="70" cy="75" r="50" pathLength="1"/></g><text class="v fi" x="70" y="83" text-anchor="middle" style="font-size:26px">83%</text><text class="fi" x="140" y="62" style="--i:2">accuracy</text><text class="k fi" x="140" y="78" style="--i:2">predicting depressive-</text><text class="k fi" x="140" y="92" style="--i:2">disorder risk</text></svg><figcaption>Reported accuracy of the models predicting depressive-disorder risk</figcaption></figure><p>The models reach <strong>83%</strong> accuracy. The repository reports no further metrics, so I do not quote any.</p></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 05 — tools</p><h2>Tech stack</h2><p class="tags"><span>Python</span><span>pandas</span><span>NumPy</span><span>scikit-learn</span><span>matplotlib</span><span>Seaborn</span><span>Jupyter</span></p></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 06 — source</p><h2>Code</h2><p><a class="btn btn-primary" href="https://github.com/rybushaikh/Mental-Health-project" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg> View on GitHub</a> <a class="btn btn-ghost" href="index.html#projects">All projects</a></p></div></section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>© <span id="year">2026</span> Rahheb Shaikh · Built from scratch</p>
+    <a href="index.html#experience">Query my career &rarr;</a>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="script.js"></script>
+<script data-goatcounter="https://rybushaikh.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

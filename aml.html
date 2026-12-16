@@ -6,7 +6,7 @@
 
 <title>AML Transaction Risk Modeling System — Rahheb Shaikh</title>
 <meta name="description" content="End-to-end financial-crime risk pipeline: rule-based BSA/AML flags, Isolation Forest, XGBoost, OFAC SDN fuzzy matching and tiered risk scoring.">
-<meta name="theme-color" content="#0b0d12">
+<meta name="theme-color" content="#0c1a24">
 
 <link rel="canonical" href="https://rybushaikh.github.io/aml.html">
 <meta property="og:type" content="website">
@@ -21,18 +21,18 @@
 <meta name="twitter:title" content="AML Transaction Risk Modeling System — Rahheb Shaikh">
 <meta name="twitter:description" content="End-to-end financial-crime risk pipeline: rule-based BSA/AML flags, Isolation Forest, XGBoost, OFAC SDN fuzzy matching and tiered risk scoring.">
 <meta name="twitter:image" content="https://rybushaikh.github.io/images/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d12'/%3E%3Ctext x='32' y='46' font-family='Arial,sans-serif' font-size='40' font-weight='700' text-anchor='middle' fill='%23ffbd39'%3ER%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='2' y='2' width='36' height='36' rx='7' fill='%23e8662a'/%3E%3Crect x='5' y='5' width='30' height='30' rx='4' fill='none' stroke='%23efe2c4' stroke-opacity='.45' stroke-width='1'/%3E%3Ctext x='20' y='27' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='18' fill='%23efe2c4'%3ERS%3C/text%3E%3C/svg%3E">
 <script>
-(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}
-if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}
-document.documentElement.setAttribute('data-theme',t);})();
+(function(){var d=document.documentElement;d.className+=' js';var t;try{t=localStorage.getItem('theme')}catch(e){}
+if(t!=='light')t='dark';d.setAttribute('data-theme',t);
+var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light'?'#f4ecdc':'#0c1a24';})();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body class="case">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4z"/></symbol>
   <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></symbol>
@@ -46,22 +46,27 @@ document.documentElement.setAttribute('data-theme',t);})();
 </svg>
 
 <a class="skip" href="#main">Skip to content</a>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="bg-veil" aria-hidden="true"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
   <div class="wrap nav-in">
-    <a class="brand" href="index.html" aria-label="Rahheb Shaikh, home">Rahheb Shaikh</a>
+    <a class="brand" href="index.html" aria-label="Rahheb Shaikh, home"><svg class="mono" viewBox="0 0 40 40" aria-hidden="true"><rect x="2" y="2" width="36" height="36" rx="7" fill="#e8662a"/><rect x="5" y="5" width="30" height="30" rx="4" fill="none" stroke="#efe2c4" stroke-opacity=".45"/><text x="20" y="27" text-anchor="middle" font-family="Gloock,Georgia,serif" font-size="18" fill="#efe2c4">RS</text></svg><span class="brand-name">Rahheb Shaikh</span></a>
     <nav class="links" id="links" aria-label="Primary">
-      <a href="index.html#about">About</a>
+      <a href="index.html#bring">Impact</a>
       <a href="index.html#experience">Experience</a>
-      <a href="index.html#building">Building</a>
       <a href="index.html#projects">Projects</a>
+      <a href="index.html#how">How I work</a>
+      <a href="index.html#about">About</a>
       <a href="index.html#skills">Skills</a>
       <a href="index.html#education">Education</a>
+      <a href="index.html#play">Quiz</a>
+      <a href="gallery.html">Gallery</a>
       <a href="index.html#contact">Contact</a>
     </nav>
     <div class="nav-act">
-      <button class="icon-btn" id="theme" type="button" aria-label="Toggle light and dark theme">
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch to day mode">
         <svg class="ic ic-sun" aria-hidden="true"><use href="#i-sun"/></svg>
         <svg class="ic ic-moon" aria-hidden="true"><use href="#i-moon"/></svg>
       </button>
@@ -73,25 +78,26 @@ document.documentElement.setAttribute('data-theme',t);})();
   </div>
 </header>
 <main id="main">
-<section class="cs-head" id="top"><div class="wrap">
-<a class="crumb" href="index.html#projects">← All projects</a>
+<section class="cs-head scene" id="top"><div class="wrap">
+<a class="crumb" href="index.html#projects">All projects</a>
 <p class="eyebrow">// case study — independent project</p>
 <h1 class="cs-title">AML Transaction Risk Modeling System</h1>
 <p class="lead">End-to-end financial-crime risk pipeline</p>
 <dl class="stats cs-stats"><div><dt>transactions</dt><dd>50,000</dd></div><div><dt>OFAC SDN entries</dt><dd>18,707</dd></div><div><dt>Isolation Forest accuracy</dt><dd>92%</dd></div><div><dt>XGBoost ROC-AUC</dt><dd>0.9917</dd></div></dl>
 </div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 01 — problem</p><h2>Problem</h2><p>Simulates the quantitative risk-modeling work of a financial institution's AML compliance team: turning raw transactions into a ranked, tiered list of customers and the action each one calls for.</p></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 02 — data</p><h2>Data</h2><ul class='plain'><li>Synthetic data: <strong>1,000</strong> customers and <strong>50,000</strong> transactions, generated with Faker.</li><li>Real data: the OFAC SDN list from the U.S. Treasury (<strong>18,707</strong> entries).</li></ul></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 03 — approach</p><h2>Approach</h2><p>A pipeline of five notebooks.</p><ol class="steps"><li><h3>01 · Data generation</h3><p>Build the synthetic customers and transactions.</p></li><li><h3>02 · Rule-based BSA/AML flags</h3><p>Structuring/smurfing, the $10,000 CTR threshold and SAR filing logic, and FATF high-risk jurisdictions.</p></li><li><h3>03 · Machine learning</h3><p>Isolation Forest (unsupervised, 92% accuracy) and XGBoost (supervised, ROC-AUC 0.9917), trained via weak supervision using the rule flags as labels.</p></li><li><h3>04 · OFAC SDN fuzzy matching</h3><p>Fuzzy name matching of customers against the SDN list with RapidFuzz.</p></li><li><h3>05 · Composite risk score</h3><p>A weighted risk score and tier classification for every customer.</p></li></ol></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 04 — results</p><h2>Results</h2><p>Every customer lands in one of four tiers, each with a defined action.</p><div class='tbl'><table><thead><tr><th>Tier</th><th>Score</th><th>Action</th><th>Customers</th></tr></thead><tbody><tr><td>Critical</td><td>80–100</td><td>Immediate SAR filing</td><td><strong>49</strong></td></tr><tr><td>High</td><td>60–80</td><td>Enhanced Due Diligence</td><td><strong>84</strong></td></tr><tr><td>Medium</td><td>30–60</td><td>Enhanced monitoring</td><td><strong>167</strong></td></tr><tr><td>Low</td><td>0–30</td><td>No action</td><td><strong>700</strong></td></tr></tbody></table></div></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 05 — what I'd do next</p><h2>What I'd do next</h2><ul class='plain'><li>Test on real (non-synthetic) labelled transaction data, since synthetic data and weak labels likely inflate the ROC-AUC.</li><li>Add network/graph features for linked accounts.</li></ul></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 06 — tech stack</p><h2>Tech stack</h2><p class="tags"><span>Python 3.9</span><span>JupyterLab</span><span>pandas</span><span>NumPy</span><span>Faker</span><span>scikit-learn</span><span>XGBoost</span><span>RapidFuzz</span><span>lxml</span><span>matplotlib</span><span>Seaborn</span></p></div></section>
-<section class="cs-sec"><div class="wrap prose"><p class="eyebrow">// 07 — code</p><h2>Code</h2>
-<p><a class="btn btn-primary" href="https://github.com/rybushaikh/aml-risk-modeling" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>View on GitHub</a> <a class="btn btn-ghost" href="index.html#projects">← All projects</a></p></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 01 — why it exists</p><h2>Problem</h2><p>Simulates the quantitative risk-modeling work of a financial institution's AML compliance team: turning raw transactions into a ranked, tiered list of customers and the action each one calls for.</p></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 02 — what I used</p><h2>Data</h2><ul class='plain'><li>Synthetic data: <strong>1,000</strong> customers and <strong>50,000</strong> transactions, generated with Faker.</li><li>Real data: the OFAC SDN list from the U.S. Treasury (<strong>18,707</strong> entries).</li></ul></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 03 — how it works</p><h2>Approach</h2><p>A pipeline of five notebooks.</p><ol class="steps"><li><h3>01 · Data generation</h3><p>Build the synthetic customers and transactions.</p></li><li><h3>02 · Rule-based BSA/AML flags</h3><p>Structuring/smurfing, the $10,000 CTR threshold and SAR filing logic, and FATF high-risk jurisdictions.</p></li><li><h3>03 · Machine learning</h3><p>Isolation Forest (unsupervised, 92% accuracy) and XGBoost (supervised, ROC-AUC 0.9917), trained via weak supervision using the rule flags as labels.</p></li><li><h3>04 · OFAC SDN fuzzy matching</h3><p>Fuzzy name matching of customers against the SDN list with RapidFuzz.</p></li><li><h3>05 · Composite risk score</h3><p>A weighted risk score and tier classification for every customer.</p></li></ol></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 04 — what came out</p><h2>Results</h2><p>Every customer lands in one of four tiers, each with a defined action.</p><div class='tbl'><table><thead><tr><th>Tier</th><th>Score</th><th>Action</th><th>Customers</th></tr></thead><tbody><tr><td>Critical</td><td>80–100</td><td>Immediate SAR filing</td><td><strong>49</strong></td></tr><tr><td>High</td><td>60–80</td><td>Enhanced Due Diligence</td><td><strong>84</strong></td></tr><tr><td>Medium</td><td>30–60</td><td>Enhanced monitoring</td><td><strong>167</strong></td></tr><tr><td>Low</td><td>0–30</td><td>No action</td><td><strong>700</strong></td></tr></tbody></table></div><p class="mono-note" style="margin-top:12px">All figures are from synthetic data with rule-based labels.</p><figure class="chart lg"><svg class="pc" viewBox="0 0 300 130" role="img" aria-label="Customers by risk tier on synthetic data: Critical 49, High 84, Medium 167, Low 700"><line class="gl" x1="62" y1="2" x2="62" y2="124"/><text class="k" x="0" y="20">Critical</text><rect class="b h" style="--i:0" x="62" y="8" width="12.5" height="18" rx="2"/><text class="fi" style="--i:0" x="80.5" y="21">49</text><text class="k" x="0" y="50">High</text><rect class="b h" style="--i:1" x="62" y="38" width="21.4" height="18" rx="2"/><text class="fi" style="--i:1" x="89.4" y="51">84</text><text class="k" x="0" y="80">Medium</text><rect class="b h" style="--i:2" x="62" y="68" width="42.5" height="18" rx="2"/><text class="fi" style="--i:2" x="110.5" y="81">167</text><text class="k" x="0" y="110">Low</text><rect class="b h" style="--i:3" x="62" y="98" width="178.0" height="18" rx="2"/><text class="fi" style="--i:3" x="246.0" y="111">700</text></svg><figcaption>Customers per risk tier (synthetic data, rule-based labels)</figcaption></figure></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 05 — next steps</p><h2>What I'd do next</h2><ul class='plain'><li>Test on real (non-synthetic) labelled transaction data, since synthetic data and weak labels likely inflate the ROC-AUC.</li><li>Add network/graph features for linked accounts.</li></ul></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 06 — tools</p><h2>Tech stack</h2><p class="tags"><span>Python 3.9</span><span>JupyterLab</span><span>pandas</span><span>NumPy</span><span>Faker</span><span>scikit-learn</span><span>XGBoost</span><span>RapidFuzz</span><span>lxml</span><span>matplotlib</span><span>Seaborn</span></p></div></section>
+<section class="cs-sec scene"><div class="wrap prose"><p class="eyebrow">// 07 — source</p><h2>Code</h2>
+<p><a class="btn btn-primary" href="https://github.com/rybushaikh/aml-risk-modeling" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-gh"/></svg>View on GitHub</a> <a class="btn btn-ghost" href="index.html#projects">All projects</a></p></div></section>
 </main>
 <footer class="foot">
   <div class="wrap foot-in">
     <p>© <span id="year">2026</span> Rahheb Shaikh · Built from scratch</p>
+    <a href="index.html#experience">Query my career &rarr;</a>
     <a href="#top">Back to top ↑</a>
   </div>
 </footer>
