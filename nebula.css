@@ -1,0 +1,82 @@
+/* page backdrop: one nebula per theme (only the active theme's image is requested), fitted to the full viewport width and panned vertically with scroll (--neb-y, set by nebula.js) */
+html{background:#06141b}
+:root[data-theme="light"]{background:#d6e3e1}
+.nebula{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+/* the image is fitted to the viewport width (never cropped sideways) and moved with a GPU transform, so it pans smoothly from top to bottom as the page scrolls */
+.nebula img{position:absolute;left:-6px;top:0;width:calc(100% + 12px);height:auto;max-width:none;display:block;will-change:transform;transform:translate3d(0,var(--neb-ty,0px),0)}
+.nebula::after{content:"";position:absolute;inset:0;background:rgba(2,10,14,.18)}
+:root[data-theme="light"] .nebula::after{background:none}
+.nebula.fx{animation:nebfx .6s ease both}
+@keyframes nebfx{from{opacity:0}to{opacity:1}}
+body{background:transparent}
+#bg-veil,.hero::before{display:none}
+
+/* neutral frosted glass, no beige */
+:root{--bg:#0a1820;--bg-rgb:10,24,32;--surface:rgba(8,20,28,.72);--surface-rgb:8,20,28;--glass:rgba(8,20,28,.64);--nav-bg:rgba(8,20,28,.78);--border:rgba(255,255,255,.16);--hi:rgba(255,255,255,.07);--blur:none;--shadow:0 8px 28px rgba(0,0,0,.25)}
+:root[data-theme="light"]{--bg:#fbfdfd;--bg-rgb:251,253,253;--surface:rgba(255,255,255,.8);--surface-rgb:255,255,255;--glass:rgba(255,255,255,.72);--nav-bg:rgba(255,255,255,.8);--border:rgba(255,255,255,.7);--hi:rgba(255,255,255,.5);--blur:none;--shadow:0 8px 28px rgba(4,30,38,.22)}
+.nav.scrolled{background:var(--nav-bg)}
+:root[data-theme="light"] .chips span,:root[data-theme="light"] .tags span,:root[data-theme="light"] figure.chart,:root[data-theme="light"] .star{border-color:rgba(20,33,43,.14)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root[data-theme]{--glass:var(--surface);--nav-bg:var(--surface)}}
+
+/* text that sits straight on the image: a soft halo so it stays readable */
+:root:not([data-theme="light"]) h1,:root:not([data-theme="light"]) h2,:root:not([data-theme="light"]) .eyebrow,:root:not([data-theme="light"]) .hero .lead,:root:not([data-theme="light"]) .hero .role,:root:not([data-theme="light"]) .tap-line,:root:not([data-theme="light"]) .tap-sub,:root:not([data-theme="light"]) .tap-title,:root:not([data-theme="light"]) .tap-fact,:root:not([data-theme="light"]) .q-help,:root:not([data-theme="light"]) .mono-note{text-shadow:0 1px 10px rgba(2,10,14,.85),0 0 3px rgba(2,10,14,.6)}
+:root[data-theme="light"] .card h2,:root[data-theme="light"] .card h3,:root[data-theme="light"] .card .eyebrow,:root[data-theme="light"] .hs-card h3,:root:not([data-theme="light"]) .card h2,:root:not([data-theme="light"]) .card h3{text-shadow:none}
+/* text that sits directly on the image keeps a halo; cards over a graph let more of it through */
+:root:not([data-theme="light"]) .impact-n dt{text-shadow:0 1px 8px rgba(2,10,14,.9)}
+:root:not([data-theme="light"]) #bring .card,:root:not([data-theme="light"]) #experience .card,:root:not([data-theme="light"]) #projects .card,:root:not([data-theme="light"]) #skills .card{background:rgba(8,20,28,.54)}
+:root[data-theme="light"] #bring .card,:root[data-theme="light"] #experience .card,:root[data-theme="light"] #projects .card,:root[data-theme="light"] #skills .card{background:rgba(255,255,255,.62)}
+/* graph band: the orb lands here, beside each section heading */
+.ghead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,40%);gap:24px;align-items:center;margin-bottom:22px}
+.ghead-t>:last-child{margin-bottom:0}
+.gband{height:270px;position:relative;pointer-events:none}
+@media (max-width:860px){.ghead{grid-template-columns:1fr;gap:10px}.gband{height:200px}}
+:root[data-theme="light"] h1,:root[data-theme="light"] h2,:root[data-theme="light"] .eyebrow,:root[data-theme="light"] .hero .lead,:root[data-theme="light"] .hero .role,:root[data-theme="light"] .tap-line,:root[data-theme="light"] .tap-sub,:root[data-theme="light"] .tap-title,:root[data-theme="light"] .tap-fact,:root[data-theme="light"] .q-help,:root[data-theme="light"] .mono-note,:root[data-theme="light"] .impact-n dt,:root[data-theme="light"] .impact-n div{text-shadow:none}
+:root[data-theme="light"] .nav{background:rgba(255,255,255,.74);backdrop-filter:blur(16px) saturate(130%);-webkit-backdrop-filter:blur(16px) saturate(130%);border-bottom-color:rgba(255,255,255,.7)}
+:root[data-theme="light"] .nav .links a,:root[data-theme="light"] .nav .brand{color:#14212b}
+/* about: the bio and details sit on one glass tile, both themes */
+#about .about{background:var(--surface);border:1px solid var(--border);border-radius:24px;padding:clamp(20px,3vw,36px);box-shadow:var(--shadow)}
+/* the peek chart is drawn over the orb's dots; a little see-through lets the dust that forms it show */
+#tap{opacity:.82}
+
+/* perf: blur only on the nav bar and the hero plate; other cards are plain translucent */
+.nav.scrolled{backdrop-filter:blur(10px) saturate(130%);-webkit-backdrop-filter:blur(10px) saturate(130%)}
+
+/* ===== LIGHT MODE: pearl nebula, text straight on the image, peacock teal + bronze-gold, no text plates ===== */
+:root[data-theme="light"]{--text:#10232B;--muted:#17303A;--accent:#0F5C63;--accent-text:#063239;--btn:#0F5C63;--on-accent:#ffffff;--accent-rgb:15,92,99;--glow:rgba(15,92,99,.12);--teal:#0F6E77;--c-orange:#C9962E;--c-red:#8A5D0F;--c-teal:#0F6E77;--gold:#8A5D0F;--gold-l:#C9962E;
+  --bg:#eef4f2;--bg-rgb:238,244,242;--surface:rgba(255,255,255,.62);--surface-rgb:255,255,255;--glass:rgba(255,255,255,.58);--nav-bg:rgba(255,255,255,.7);--border:rgba(255,255,255,.78);--hi:rgba(255,255,255,.55);--shadow:0 8px 28px rgba(15,92,99,.14);--syn-n:#8A5D0F;--syn-s:#0F5C63;--koi:#fffaf0}
+:root[data-theme="light"] h1,:root[data-theme="light"] h2,:root[data-theme="light"] .eyebrow,:root[data-theme="light"] .hero .lead,:root[data-theme="light"] .hero .role,:root[data-theme="light"] .tap-line,:root[data-theme="light"] .tap-sub,:root[data-theme="light"] .tap-title,:root[data-theme="light"] .tap-fact,:root[data-theme="light"] .q-help,:root[data-theme="light"] .mono-note,:root[data-theme="light"] .impact-n dt,:root[data-theme="light"] .hero-copy p,:root[data-theme="light"] .ghead-t p{text-shadow:0 1px 1px rgba(255,255,255,.35)}
+:root[data-theme="light"] .card :is(h2,h3,.eyebrow),:root[data-theme="light"] .hs-card h3,:root[data-theme="light"] .about :is(h2,.eyebrow){text-shadow:none}
+/* bronze-gold for eyebrows, labels and number highlights; peacock teal for links, buttons and the coloured half of headings */
+:root[data-theme="light"] :is(.eyebrow,.trk-h,.sub-h,.hs-box h4,.offclock h3,.hl .hl-n,.hs-n,.chips b,.g-cat,.edu-grid .gpa,.card li strong,.star strong,.hs-box strong,.hs-box+.hs-box p strong,.fams span,.kpi-cats span,.tap-sub b,.tap-fact b,.tap-tip b,.g-meta b,.star h5,.more .xh,.pc text.v,.toggle){color:#3E2602;fill:#3E2602}
+:root[data-theme="light"] :is(.impact-n dd,.g-big,.hand,.pc text.big,.ini){color:#4A3003;fill:#4A3003}
+:root[data-theme="light"] :is(h1 em,h2 em,.hero h1 .nm,.hero .role,h1 .nm){color:#0B4A50}
+:root[data-theme="light"] .impact-n dd{color:#4A3003}
+:root[data-theme="light"] .nav{background:rgba(255,255,255,.7);border-bottom-color:rgba(255,255,255,.7)}
+:root[data-theme="light"] .nav .links a,:root[data-theme="light"] .nav .brand{color:#10232B}
+:root[data-theme="light"] .nav .links a.active{color:#0F5C63;background:rgba(15,92,99,.12)}
+:root[data-theme="light"] .nav .mono rect{fill:#0F5C63}
+:root[data-theme="light"] .hero-copy{background:none;border:0;padding:0 16px 0 0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+:root[data-theme="light"] h2 em::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14' preserveAspectRatio='none'%3E%3Cpath d='M2 8C30 3 70 10 110 6S175 4 198 7C178 10 150 12 105 11S30 12 2 8Z' fill='%23C9962E' fill-opacity='.9'/%3E%3C/svg%3E")}
+:root[data-theme="light"] .ink path{stroke:#C9962E}
+:root[data-theme="light"] .stone.on circle{filter:drop-shadow(0 0 4px rgba(201,150,46,.7))}
+:root[data-theme="light"] #about .about{background:rgba(255,255,255,.62)}
+:root[data-theme="light"] #about .facts li{border-top-color:rgba(16,35,43,.18)}
+:root[data-theme="light"] .tap-tip{background:rgba(255,255,255,.92)}
+
+/* ===== LIGHT MODE round 8: adaptive ink (nebula.js toggles .on-dark where the image behind is deep) + dividers ===== */
+html:root:root[data-theme="light"] :is(h1,h2,.eyebrow,.lead,.role,.mono-note,.tap-line,.tap-sub,.tap-title,.tap-fact,.q-help,.impact-n dt,.impact-n dd,.hero-copy p,.ghead-t p,.rail-dot span){transition:color .3s,text-shadow .3s}
+html:root:root[data-theme="light"] .on-dark{color:#DCE6E6;text-shadow:0 1px 1px rgba(0,20,28,.45)}
+html:root:root[data-theme="light"] h1.on-dark,html:root:root[data-theme="light"] h2.on-dark,html:root:root[data-theme="light"] .tap-title.on-dark,html:root:root[data-theme="light"] .on-dark :is(h1,h2){color:#F4F1EA}
+html:root:root[data-theme="light"] .on-dark :is(em,.nm,.acc,.role),html:root:root[data-theme="light"] .hero h1.on-dark .nm,html:root:root[data-theme="light"] .hero .role.on-dark #role,html:root:root[data-theme="light"] .hero .role.on-dark,html:root:root[data-theme="light"] .on-dark a:not(.btn){color:#7FE0D6}
+html:root:root[data-theme="light"] .eyebrow.on-dark,html:root:root[data-theme="light"] .on-dark .eyebrow,html:root:root[data-theme="light"] .impact-n dt.on-dark,html:root:root[data-theme="light"] .on-dark :is(b,strong,.tap-sub b,.tap-fact b){color:#F2C46B}
+html:root:root[data-theme="light"] .on-dark :is(.hl-n,.big,.num){color:#F2C46B}
+html:root:root[data-theme="light"] .on-dark .rail-lab,html:root:root[data-theme="light"] .on-dark button,html:root:root[data-theme="light"] .on-dark li,html:root:root[data-theme="light"] .on-dark span{color:inherit}
+html:root:root[data-theme="light"] .how-rail.on-dark,html:root:root[data-theme="light"] .peek-rail.on-dark{--text:#F4F1EA;--muted:#DCE6E6;--accent:#7FE0D6;--accent-text:#F4F1EA}
+/* dividers: warm gold stitches read on both the deep teal and the cream parts of the image */
+html:root:root[data-theme="light"] .wave{color:#E0B04A}
+html:root:root[data-theme="light"] .wave .stc path{opacity:.85;stroke-width:1.6;filter:drop-shadow(0 0 1px rgba(5,30,36,.55))}
+html:root:root[data-theme="light"] .wave .stc.hot path{stroke:#B97A12}
+html:root:root[data-theme="light"] .impact-n,html:root:root[data-theme="light"] .impact-n>*{border-top-color:rgba(224,176,74,.85)}
+html:root:root[data-theme="light"] .impact-n dd.on-dark{color:#F2C46B}
+html:root:root[data-theme="light"] .rail-dot span.on-dark,html:root:root[data-theme="light"] .rail-dot[aria-current="step"] span.on-dark{color:#F4F1EA}
+html:root:root[data-theme="light"] .contact-links.on-dark .link{color:#7FE0D6;text-shadow:0 1px 1px rgba(0,20,28,.5)}

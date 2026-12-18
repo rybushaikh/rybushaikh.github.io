@@ -29,6 +29,7 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Caveat:wght@600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="nebula.css">
 </head>
 <body class="home">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -43,6 +44,7 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light
   <symbol id="i-moon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></symbol>
 </svg>
 <a class="skip" href="#main">Skip to content</a>
+<div class="nebula" aria-hidden="true"></div>
 <canvas id="bg" aria-hidden="true"></canvas>
 <div id="bg-veil" aria-hidden="true"></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
@@ -100,15 +102,16 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light
     <div class="peek-stage" id="peek-stage">
       <div class="peek-copy" id="peek-copy">
         <p class="eyebrow">// A peek at my latest project</p>
-        <h2>Every stitch is a <em>month of news.</em></h2>
-        <p class="tap-line">My Fear in the Headlines project: the share of NYT and Guardian headlines my model rated scary, 2003-2026. Scroll for the monthly stitches. <a class="link" href="media-fear.html">Read the study</a></p>
+        <h2>Did the news get <em>scarier?</em></h2>
+        <p class="tap-line">My Fear in the Headlines project: the share of NYT and Guardian headlines my model rated scary, 2003-2026. <a class="link" href="media-fear.html">Read the study</a></p>
         <p class="tap-sub" id="tap-sub"></p>
       </div>
-      <canvas id="tap" tabindex="0" role="img" aria-label="Data tapestry. Each stitch is one month from 2003 to 2026, coloured by the average share of New York Times and Guardian headlines rated scary. Use the arrow keys to move between months."></canvas>
-      <p class="tap-title" id="tap-title">Every stitch is one month: share of NYT + Guardian news headlines rated scary, 2003-2026</p>
+      <canvas id="tap" tabindex="0" role="img" aria-label="Line chart: the yearly share of headlines rated scary, 2003 to 2026, for the New York Times, the Guardian, ABC and HuffPost. Use the left and right arrow keys to move between years."></canvas>
+      <p class="tap-title" id="tap-title">Share of news headlines rated scary, by year, 2003-2026</p>
       <p class="tap-fact" id="tap-fact"></p>
       <div class="tap-tip" id="tap-tip" aria-hidden="true"></div>
       <p class="sr" id="tap-live" role="status" aria-live="polite"></p>
+      <div class="peek-rail" id="peek-rail" role="group" aria-label="Chart steps"><i class="rail-fill" aria-hidden="true"></i><button type="button" class="rail-dot" data-step="0" aria-label="Step 1: NYT"><i></i><span>NYT</span></button><button type="button" class="rail-dot" data-step="1" aria-label="Step 2: Guardian"><i></i><span>Guardian</span></button><button type="button" class="rail-dot" data-step="2" aria-label="Step 3: In context"><i></i><span>In context</span></button></div>
     </div>
   </div>
   <div class="sr"><table><caption>Share of headlines rated scary (Fear in the Headlines)</caption><thead><tr><th scope="col">Measure</th><th scope="col">Scary share</th></tr></thead><tbody><tr><td>NYT news, 2017-19</td><td>8.2%</td></tr><tr><td>NYT news, 2024-26</td><td>10.7%</td></tr><tr><td>NYT, August 2021 (scariest month)</td><td>16.2%</td></tr><tr><td>NYT, October 2023</td><td>15.6%</td></tr></tbody></table></div>
@@ -116,9 +119,11 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light
 </section>
 <section class="tile scene" id="bring">
   <div class="wrap">
+    <div class="ghead"><div class="ghead-t">
     <p class="eyebrow">// career highlights</p>
     <h2>Where I moved the <em>needle</em></h2>
     <div class="lens-tabs" role="tablist" aria-label="Career tracks"><button type="button" class="tab" role="tab" id="tab-0" aria-controls="trk-0" aria-selected="true" tabindex="0">Data Analysis</button><button type="button" class="tab" role="tab" id="tab-1" aria-controls="trk-1" aria-selected="false" tabindex="-1">Data Engineering</button><button type="button" class="tab" role="tab" id="tab-2" aria-controls="trk-2" aria-selected="false" tabindex="-1">Data Science &amp; ML</button><button type="button" class="tab" role="tab" id="tab-3" aria-controls="trk-3" aria-selected="false" tabindex="-1">Business Analysis</button><button type="button" class="tab" role="tab" id="tab-4" aria-controls="trk-4" aria-selected="false" tabindex="-1">Product Analytics</button></div>
+    </div><div class="gband" id="gb-bring" aria-hidden="true"></div></div>
     <div class="tracks">
 <div class="track" role="tabpanel" id="trk-0" aria-labelledby="tab-0"><h3 class="trk-h">Data Analysis</h3><dl class="impact-n"><div><dt>reporting accuracy after automating placement and payroll reports</dt><dd><span class="count" data-to="99" data-suf="%">99%</span></dd></div><div><dt>less weekly reporting effort</dt><dd><span class="count" data-to="45" data-suf="%">45%</span></dd></div><div><dt>data accuracy over 4,000+ organizations</dt><dd><span class="count" data-to="98" data-suf="%">98%</span></dd></div><div><dt>less inventory waste</dt><dd><span class="count" data-to="30" data-suf="%">30%</span></dd></div></dl><div class="hl-grid"><article class="card hl"><span class="hl-n">99%</span><h4>Automated reporting</h4><p>Python/SQL with dbt data-quality tests behind placement and payroll reporting.</p><p class="where">Phoenix Solutions Inc., May 2025 – now</p><a class="link" href="#exp-phoenix">See the Phoenix story</a></article><article class="card hl"><span class="hl-n">45%</span><h4>Weekly effort, cut</h4><p>The same automation replaced manual, error-prone placement and payroll reports.</p><p class="where">Phoenix Solutions Inc., May 2025 – now</p><a class="link" href="#exp-phoenix">See the Phoenix story</a></article><article class="card hl"><span class="hl-n">98%</span><h4>Reliable data at scale</h4><p>Python (BeautifulSoup, pandas) and SQL ingestion, built and validated for College ASPECTS.</p><p class="where">Rebecca Everlene Trust Company, Oct 2024 – May 2025</p><a class="link" href="#exp-rebecca">See the Rebecca Everlene story</a></article><article class="card hl"><span class="hl-n">30%</span><h4>Dashboards to less waste</h4><p>Power BI dashboards on a new Snowflake and BigQuery warehouse also cut order time 25%.</p><p class="where">Textile Manufacturing Co., Mar 2021 – Aug 2022</p><a class="link" href="#exp-textile">See the Textile story</a></article></div></div>
 <div class="track" role="tabpanel" id="trk-1" aria-labelledby="tab-1"><h3 class="trk-h">Data Engineering</h3><dl class="impact-n"><div><dt>less manual cleaning time after rebuilding pipelines in Airflow</dt><dd><span class="count" data-to="45" data-suf="%">45%</span></dd></div><div><dt>organizations ingested at 98% accuracy</dt><dd><span class="count" data-to="4000" data-comma data-suf="+">4,000+</span></dd></div><div><dt>claims run through an AWS Glue and Athena pipeline</dt><dd><span class="count" data-to="857563" data-comma data-suf="">857,563</span></dd></div><div><dt>tables in the normalized PostgreSQL schema</dt><dd><span class="count" data-to="6" data-suf="">6</span></dd></div></dl><div class="hl-grid g5"><article class="card hl"><span class="hl-n">Snowflake + BigQuery</span><h4>Warehouse migration</h4><p>Moved paper sales and inventory to Snowflake and BigQuery on AWS (RDS, S3): live, real-time tracking for the first time.</p><p class="where">Textile Manufacturing Co., Mar 2021 – Aug 2022</p><a class="link" href="#exp-textile">See the Textile story</a></article><article class="card hl"><span class="hl-n">45%</span><h4>Airflow pipelines</h4><p>Rebuilt preprocessing pipelines (pandas, NumPy, NLTK) scheduled in Airflow; manual cleaning time down 45%.</p><p class="where">TaxGPT.ca, Oct 2023 – May 2024</p><a class="link" href="#exp-taxgpt">See the TaxGPT story</a></article><article class="card hl"><span class="hl-n">dbt tests</span><h4>Data-quality tests</h4><p>dbt data-quality tests sit behind the automated placement and payroll reporting, which runs at 99% accuracy.</p><p class="where">Phoenix Solutions Inc., May 2025 – now</p><a class="link" href="#exp-phoenix">See the Phoenix story</a></article><article class="card hl"><span class="hl-n">4,000+</span><h4>Ingestion at scale</h4><p>Python (BeautifulSoup, pandas) and SQL ingestion over 4,000+ organizations, validated to 98% accuracy.</p><p class="where">Rebecca Everlene Trust Company, Oct 2024 – May 2025</p><a class="link" href="#exp-rebecca">See the Rebecca Everlene story</a></article><article class="card hl"><span class="hl-n">857,563</span><h4>Claims pipeline</h4><p>CMS synthetic claims through AWS Glue (PySpark) and Athena into a normalized 6-table PostgreSQL schema.</p><p class="where">Medicare Claims Analytics Platform, portfolio project</p><a class="link" href="medicare.html">Read the case study</a></article></div></div>
@@ -130,12 +135,14 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light
 </section>
 <section class="tile scene" id="experience">
   <div class="wrap">
+    <div class="ghead"><div class="ghead-t">
     <p class="eyebrow">// career so far</p>
     <h2>Where I've <em>worked</em></h2>
     <div class="q-bar">
       <button class="btn btn-primary q-open" id="q-open" type="button" aria-expanded="false" aria-controls="q-drop"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M7 12h10M10 18h4"/></svg><span>Query my career</span><span class="q-chev" aria-hidden="true">&#9662;</span></button>
       <span class="q-help">Filter my roles and projects by tool or industry, and watch the SQL write itself.</span>
     </div>
+    </div><div class="gband" id="gb-experience" aria-hidden="true"></div></div>
     <div class="q-drop" id="q-drop"><div class="q-drop-in">
     <div class="exp-tools" id="exp-tools" hidden></div>
     <div class="q-in" id="query-app">
@@ -216,9 +223,11 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light
 </section>
 <section class="tile scene" id="projects">
   <div class="wrap">
+    <div class="ghead"><div class="ghead-t">
     <p class="eyebrow">// selected work</p>
     <h2>Featured case <em>studies</em></h2>
     <p class="mono-note fam-key">DA data analytics · DS data science · DE data engineering · BA business analysis</p>
+    </div><div class="gband" id="gb-projects" aria-hidden="true"></div></div>
     <div class="proj-grid">
 <article id="proj-fear" class="card proj"><div class="proj-top"><div><span class="badge">Case study</span><h3>Fear in the Headlines</h3><p class="sub">Independent research</p></div><p class="fams"><span class="sr">Role families: </span><span title="Data science">DS</span><span title="Data analytics">DA</span></p></div><figure class="chart"><svg class="slope" viewBox="0 0 300 150" role="img" aria-label="NYT scary share of headlines rose from 8.2% in 2017-19 to 10.7% in 2024-26">
 <line class="gl" x1="30" y1="120" x2="290" y2="120"/><line class="gl" x1="30" y1="78.3" x2="290" y2="78.3"/><line class="gl" x1="30" y1="36.7" x2="290" y2="36.7"/>
@@ -264,8 +273,10 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light
 </section>
 <section class="tile scene" id="about">
   <div class="wrap">
+    <div class="ghead"><div class="ghead-t">
     <p class="eyebrow">// behind the dashboards</p>
     <h2>A little more <em>about me</em></h2>
+    </div><div class="gband" id="gb-about" aria-hidden="true"></div></div>
     <div class="about">
       <figure class="portrait">
         <div class="ph" id="about-car" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Photos of Rahheb, swipe or use the buttons">
@@ -300,8 +311,10 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light
 </section>
 <section class="tile scene" id="skills">
   <div class="wrap">
+    <div class="ghead"><div class="ghead-t">
     <p class="eyebrow">// skills</p>
     <h2>Toolkit</h2>
+    </div><div class="gband" id="gb-skills" aria-hidden="true"></div></div>
     <div class="skills">
       <div class="card sk sk-sql"><h3>SQL &amp; data modeling</h3><p class="sk-use">Reporting automation, College ASPECTS ingestion and the Medicare 6-table PostgreSQL schema.</p><p class="tags"><span>SQL (PostgreSQL, MySQL)</span><span>Snowflake</span><span>BigQuery</span><span>dbt</span></p></div>
       <div class="card sk sk-de"><h3>Data engineering</h3><p class="sk-use">Airflow cleaning pipelines at TaxGPT and the Snowflake and BigQuery migration at Textile.</p><p class="tags"><span>Apache Airflow</span><span>dbt data-quality tests</span><span>AWS (S3, Glue, Athena, RDS)</span><span>PySpark (AWS Glue)</span><span>Spark</span><span>Python/SQL ingestion</span></p></div>
@@ -449,5 +462,7 @@ var m=document.querySelector('meta[name=theme-color]');if(m)m.content=t==='light
 <script src="tapestry.js"></script>
 <script src="script.js"></script>
 <script data-goatcounter="https://rybushaikh.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="images/nebula-light-lum.js" defer></script>
+<script src="nebula.js" defer></script>
 </body>
 </html>
